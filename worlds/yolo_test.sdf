@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OTOMATİK ÜRETİLDİ: src/gen_world.py --dist 10.0 --amp 5.0 --wide 8.5 -->
+<sdf version="1.9">
+  <world name="yolo_test">
+    <physics type="ode">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>250</real_time_update_rate>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type="adiabatic"/>
+    <scene>
+      <grid>false</grid>
+      <ambient>0.5 0.5 0.5 1</ambient>
+      <background>0.62 0.78 0.95 1</background>
+      <shadows>true</shadows>
+    </scene>
+
+    <light name="sun" type="directional">
+      <pose>0 0 100 0 0 0</pose>
+      <cast_shadows>true</cast_shadows>
+      <intensity>1</intensity>
+      <direction>-0.4 0.3 -0.85</direction>
+      <diffuse>0.95 0.95 0.95 1</diffuse>
+      <specular>0.3 0.3 0.3 1</specular>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>1 1</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>500 500</size></plane></geometry>
+          <material>
+            <ambient>0.42 0.55 0.35 1</ambient>
+            <diffuse>0.42 0.55 0.35 1</diffuse>
+            <specular>0.05 0.05 0.05 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Yürüyüş hattını belirten zemin şeridi (yalnızca görsel) -->
+    <model name="yurume_seridi">
+      <static>true</static>
+      <pose>10.0 0 0.005 0 0 0</pose>
+      <link name="link">
+        <visual name="v"><geometry><box><size>1.2 20.0 0.01</size></box></geometry>
+          <material><ambient>0.55 0.5 0.45 1</ambient><diffuse>0.55 0.5 0.45 1</diffuse></material></visual>
+      </link>
+    </model>
+
+    <!-- TEST HEDEFİ: drone'dan sabit 10.0 m uzaklıkta sağa-sola yürüyüp duran insan -->
+    <actor name="insan">
+      <skin>
+        <filename>https://fuel.gazebosim.org/1.0/Mingfei/models/actor/tip/files/meshes/walk.dae</filename>
+        <scale>1.0</scale>
+      </skin>
+      <animation name="walk">
+        <filename>https://fuel.gazebosim.org/1.0/Mingfei/models/actor/tip/files/meshes/walk.dae</filename>
+        <interpolate_x>true</interpolate_x>
+      </animation>
+      <script>
+        <loop>true</loop>
+        <delay_start>0</delay_start>
+        <auto_start>true</auto_start>
+        <trajectory id="0" type="walk" tension="0.0">
+          <waypoint><time>0.00</time><pose>10.000 0.000 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>4.55</time><pose>10.000 5.000 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>7.05</time><pose>10.000 5.000 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>7.85</time><pose>10.000 5.000 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>16.94</time><pose>10.000 -5.000 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>19.44</time><pose>10.000 -5.000 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>20.24</time><pose>10.000 -5.000 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>32.51</time><pose>10.000 8.500 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>35.01</time><pose>10.000 8.500 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>35.81</time><pose>10.000 8.500 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>51.26</time><pose>10.000 -8.500 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>53.76</time><pose>10.000 -8.500 1.0 0 0 -1.5708</pose></waypoint>
+          <waypoint><time>54.56</time><pose>10.000 -8.500 1.0 0 0 1.5708</pose></waypoint>
+          <waypoint><time>62.29</time><pose>10.000 0.000 1.0 0 0 1.5708</pose></waypoint>
+        </trajectory>
+      </script>
+      <!-- Segmentasyon kamerası için semantik etiket: 1 = person -->
+      <plugin filename="gz-sim-label-system" name="gz::sim::systems::Label">
+        <label>1</label>
+      </plugin>
+    </actor>
+
+    <model name="kutu_kirmizi">
+      <static>true</static>
+      <pose>16.0 -6 0.5 0 0 0.4</pose>
+      <link name="link">
+        <visual name="v"><geometry><box><size>1 1 1</size></box></geometry>
+          <material><ambient>0.8 0.1 0.1 1</ambient><diffuse>0.8 0.1 0.1 1</diffuse></material></visual>
+        <collision name="c"><geometry><box><size>1 1 1</size></box></geometry></collision>
+      </link>
+    </model>
+    <model name="kutu_mavi">
+      <static>true</static>
+      <pose>18.0 4 0.75 0 0 0</pose>
+      <link name="link">
+        <visual name="v"><geometry><box><size>1.5 1.5 1.5</size></box></geometry>
+          <material><ambient>0.1 0.2 0.8 1</ambient><diffuse>0.1 0.2 0.8 1</diffuse></material></visual>
+        <collision name="c"><geometry><box><size>1.5 1.5 1.5</size></box></geometry></collision>
+      </link>
+    </model>
+    <model name="kutu_sari_dar">
+      <static>true</static>
+      <pose>14.0 1.5 0.9 0 0 0</pose>
+      <link name="link">
+        <visual name="v"><geometry><box><size>0.45 0.35 1.8</size></box></geometry>
+          <material><ambient>0.85 0.75 0.2 1</ambient><diffuse>0.85 0.75 0.2 1</diffuse></material></visual>
+        <collision name="c"><geometry><box><size>0.45 0.35 1.8</size></box></geometry></collision>
+      </link>
+    </model>
+    <model name="direk">
+      <static>true</static>
+      <pose>13.0 -3 1.0 0 0 0</pose>
+      <link name="link">
+        <visual name="v"><geometry><cylinder><radius>0.12</radius><length>2.0</length></cylinder></geometry>
+          <material><ambient>0.3 0.3 0.3 1</ambient><diffuse>0.3 0.3 0.3 1</diffuse></material></visual>
+        <collision name="c"><geometry><cylinder><radius>0.12</radius><length>2.0</length></cylinder></geometry></collision>
+      </link>
+    </model>
+    <model name="agac_1">
+      <static>true</static>
+      <pose>20.0 -2 0 0 0 0</pose>
+      <link name="link">
+        <visual name="trunk"><pose>0 0 1.0 0 0 0</pose>
+          <geometry><cylinder><radius>0.15</radius><length>2.0</length></cylinder></geometry>
+          <material><ambient>0.4 0.25 0.1 1</ambient><diffuse>0.4 0.25 0.1 1</diffuse></material></visual>
+        <visual name="crown"><pose>0 0 2.6 0 0 0</pose>
+          <geometry><sphere><radius>1.0</radius></sphere></geometry>
+          <material><ambient>0.1 0.5 0.15 1</ambient><diffuse>0.1 0.5 0.15 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="agac_2">
+      <static>true</static>
+      <pose>22.0 7 0 0 0 0</pose>
+      <link name="link">
+        <visual name="trunk"><pose>0 0 1.0 0 0 0</pose>
+          <geometry><cylinder><radius>0.15</radius><length>2.0</length></cylinder></geometry>
+          <material><ambient>0.4 0.25 0.1 1</ambient><diffuse>0.4 0.25 0.1 1</diffuse></material></visual>
+        <visual name="crown"><pose>0 0 2.6 0 0 0</pose>
+          <geometry><sphere><radius>1.0</radius></sphere></geometry>
+          <material><ambient>0.1 0.5 0.15 1</ambient><diffuse>0.1 0.5 0.15 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="duvar">
+      <static>true</static>
+      <pose>30.0 0 2 0 0 0</pose>
+      <link name="link">
+        <visual name="v"><geometry><box><size>0.5 40 4</size></box></geometry>
+          <material><ambient>0.65 0.6 0.55 1</ambient><diffuse>0.65 0.6 0.55 1</diffuse></material></visual>
+        <collision name="c"><geometry><box><size>0.5 40 4</size></box></geometry></collision>
+      </link>
+    </model>
+
+    <!-- PX4 SITL'in bağlanacağı drone (PX4_GZ_MODEL_NAME=x500_yolo_0) -->
+    <include>
+      <uri>model://x500_yolo</uri>
+      <name>x500_yolo_0</name>
+      <pose>0 0 0.25 0 0 0</pose>
+    </include>
+
+    <!-- Rapor görselleri için sahneyi yandan-yukarıdan gören sabit gözlem kamerası -->
+    <model name="gozlem_kamerasi">
+      <static>true</static>
+      <pose>-7 -3 5.5 0 0.30 0.197</pose>
+      <link name="link">
+        <sensor name="gozlem" type="camera">
+          <topic>yolo/observer/image</topic>
+          <always_on>true</always_on>
+          <update_rate>2</update_rate>
+          <camera>
+            <horizontal_fov>1.15</horizontal_fov>
+            <image><width>960</width><height>540</height></image>
+            <clip><near>0.1</near><far>300</far></clip>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>47.397971057728974</latitude_deg>
+      <longitude_deg>8.546163739800146</longitude_deg>
+      <elevation>0</elevation>
+    </spherical_coordinates>
+  </world>
+</sdf>

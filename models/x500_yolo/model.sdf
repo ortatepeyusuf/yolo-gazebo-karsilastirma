@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  x500_yolo : PX4 x500 quadrotor + ileri bakan RGB kamera + semantik segmentasyon (yer gerçeği) kamerası.
+  İki sensör aynı link/poz/FOV/çözünürlükte olduğundan, segmentasyon maskesindeki insan
+  pikselleri (label=1) RGB görüntüdeki insanla piksel düzeyinde örtüşür; yer gerçeği kutusu
+  bu maskenin sınırlarından (sıkı kutu) çıkarılır.
+  Not: boundingbox_camera animasyonlu (skinned) actor için gevşek/kaymış kutu ürettiğinden kullanılmadı.
+-->
+<sdf version="1.9">
+  <model name="x500_yolo">
+    <include merge="true">
+      <uri>model://x500</uri>
+    </include>
+
+    <link name="camera_link">
+      <pose relative_to="base_link">0.12 0 0.242 0 0 0</pose>
+      <inertial>
+        <mass>0.05</mass>
+        <inertia>
+          <ixx>0.00004</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>0.00004</iyy><iyz>0</iyz><izz>0.00004</izz>
+        </inertia>
+      </inertial>
+      <visual name="camera_housing">
+        <geometry><box><size>0.03 0.06 0.04</size></box></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+
+      <!-- Modellerin girdi aldığı RGB kamera -->
+      <sensor name="rgb_camera" type="camera">
+        <topic>yolo/camera/image</topic>
+        <always_on>true</always_on>
+        <update_rate>5</update_rate>
+        <visualize>false</visualize>
+        <camera>
+          <horizontal_fov>1.2</horizontal_fov>
+          <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>0.1</near><far>200</far></clip>
+        </camera>
+      </sensor>
+
+
+      <!-- Yer gerçeği (piksel düzeyi): semantik segmentasyon; insan maskesinden sıkı kutu çıkarılır -->
+      <sensor name="seg_camera" type="segmentation">
+        <topic>yolo/camera/seg</topic>
+        <always_on>true</always_on>
+        <update_rate>5</update_rate>
+        <visualize>false</visualize>
+        <camera>
+          <segmentation_type>semantic</segmentation_type>
+          <horizontal_fov>1.2</horizontal_fov>
+          <image><width>640</width><height>480</height></image>
+          <clip><near>0.1</near><far>200</far></clip>
+        </camera>
+      </sensor>
+    </link>
+
+    <joint name="camera_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+    </joint>
+  </model>
+</sdf>

@@ -1,0 +1,7838 @@
+{
+ "world": {
+  "dist_m": 10.0,
+  "amp_m": 5.0,
+  "wide_m": 8.5,
+  "speed_mps": 1.1,
+  "pause_s": 2.5,
+  "turn_s": 0.8,
+  "cycle_s": 62.29090909090908,
+  "waypoints": [
+   [
+    0.0,
+    10.0,
+    0.0,
+    1.5707963267948966
+   ],
+   [
+    4.545454545454545,
+    10.0,
+    5.0,
+    1.5707963267948966
+   ],
+   [
+    7.045454545454545,
+    10.0,
+    5.0,
+    1.5707963267948966
+   ],
+   [
+    7.845454545454545,
+    10.0,
+    5.0,
+    -1.5707963267948966
+   ],
+   [
+    16.936363636363634,
+    10.0,
+    -5.0,
+    -1.5707963267948966
+   ],
+   [
+    19.436363636363634,
+    10.0,
+    -5.0,
+    -1.5707963267948966
+   ],
+   [
+    20.236363636363635,
+    10.0,
+    -5.0,
+    1.5707963267948966
+   ],
+   [
+    32.50909090909091,
+    10.0,
+    8.5,
+    1.5707963267948966
+   ],
+   [
+    35.00909090909091,
+    10.0,
+    8.5,
+    1.5707963267948966
+   ],
+   [
+    35.809090909090905,
+    10.0,
+    8.5,
+    -1.5707963267948966
+   ],
+   [
+    51.26363636363636,
+    10.0,
+    -8.5,
+    -1.5707963267948966
+   ],
+   [
+    53.76363636363636,
+    10.0,
+    -8.5,
+    -1.5707963267948966
+   ],
+   [
+    54.563636363636355,
+    10.0,
+    -8.5,
+    1.5707963267948966
+   ],
+   [
+    62.29090909090908,
+    10.0,
+    0.0,
+    1.5707963267948966
+   ]
+  ]
+ },
+ "image_size": [
+  640,
+  480
+ ],
+ "frames": [
+  {
+   "stamp": 33.2,
+   "file": "images/000033.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 33.4,
+   "file": "images/000033.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 33.6,
+   "file": "images/000033.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 33.8,
+   "file": "images/000033.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 34.0,
+   "file": "images/000034.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 34.2,
+   "file": "images/000034.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 34.4,
+   "file": "images/000034.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 34.6,
+   "file": "images/000034.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 34.8,
+   "file": "images/000034.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 35.0,
+   "file": "images/000035.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 35.2,
+   "file": "images/000035.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 35.4,
+   "file": "images/000035.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 35.6,
+   "file": "images/000035.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 35.8,
+   "file": "images/000035.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 36.0,
+   "file": "images/000036.000.png",
+   "gt": [],
+   "actor_y": 8.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 36.2,
+   "file": "images/000036.200.png",
+   "gt": [],
+   "actor_y": 8.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 36.4,
+   "file": "images/000036.400.png",
+   "gt": [],
+   "actor_y": 7.85,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 36.6,
+   "file": "images/000036.600.png",
+   "gt": [],
+   "actor_y": 7.63,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 36.8,
+   "file": "images/000036.800.png",
+   "gt": [],
+   "actor_y": 7.41,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 37.0,
+   "file": "images/000037.000.png",
+   "gt": [],
+   "actor_y": 7.19,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 37.2,
+   "file": "images/000037.200.png",
+   "gt": [],
+   "actor_y": 6.97,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 37.4,
+   "file": "images/000037.400.png",
+   "gt": [],
+   "actor_y": 6.75,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 37.6,
+   "file": "images/000037.600.png",
+   "gt": [],
+   "actor_y": 6.53,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 37.8,
+   "file": "images/000037.800.png",
+   "gt": [
+    [
+     0.0,
+     292.0,
+     17.0,
+     361.0
+    ]
+   ],
+   "actor_y": 6.31,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 38.0,
+   "file": "images/000038.000.png",
+   "gt": [
+    [
+     0.0,
+     281.0,
+     26.0,
+     361.0
+    ]
+   ],
+   "actor_y": 6.09,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 38.2,
+   "file": "images/000038.200.png",
+   "gt": [
+    [
+     0.0,
+     281.0,
+     30.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.87,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 38.4,
+   "file": "images/000038.400.png",
+   "gt": [
+    [
+     8.0,
+     280.0,
+     38.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.65,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 38.6,
+   "file": "images/000038.600.png",
+   "gt": [
+    [
+     9.0,
+     280.0,
+     48.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.43,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 38.8,
+   "file": "images/000038.800.png",
+   "gt": [
+    [
+     24.0,
+     279.0,
+     51.0,
+     357.0
+    ]
+   ],
+   "actor_y": 5.21,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 39.0,
+   "file": "images/000039.000.png",
+   "gt": [
+    [
+     36.0,
+     279.0,
+     69.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.99,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 39.2,
+   "file": "images/000039.200.png",
+   "gt": [
+    [
+     43.0,
+     279.0,
+     81.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.77,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 39.4,
+   "file": "images/000039.400.png",
+   "gt": [
+    [
+     57.0,
+     279.0,
+     88.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.55,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 39.6,
+   "file": "images/000039.600.png",
+   "gt": [
+    [
+     68.0,
+     279.0,
+     96.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 39.8,
+   "file": "images/000039.800.png",
+   "gt": [
+    [
+     75.0,
+     279.0,
+     113.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 40.0,
+   "file": "images/000040.000.png",
+   "gt": [
+    [
+     85.0,
+     278.0,
+     115.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 40.2,
+   "file": "images/000040.200.png",
+   "gt": [
+    [
+     103.0,
+     278.0,
+     130.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 40.4,
+   "file": "images/000040.400.png",
+   "gt": [
+    [
+     111.0,
+     277.0,
+     146.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 40.6,
+   "file": "images/000040.600.png",
+   "gt": [
+    [
+     122.0,
+     278.0,
+     155.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 40.8,
+   "file": "images/000040.800.png",
+   "gt": [
+    [
+     138.0,
+     278.0,
+     164.0,
+     356.0
+    ]
+   ],
+   "actor_y": 3.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 41.0,
+   "file": "images/000041.000.png",
+   "gt": [
+    [
+     146.0,
+     279.0,
+     183.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 41.2,
+   "file": "images/000041.200.png",
+   "gt": [
+    [
+     154.0,
+     279.0,
+     187.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 41.4,
+   "file": "images/000041.400.png",
+   "gt": [
+    [
+     177.0,
+     280.0,
+     199.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 41.6,
+   "file": "images/000041.600.png",
+   "gt": [
+    [
+     185.0,
+     280.0,
+     220.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 41.8,
+   "file": "images/000041.800.png",
+   "gt": [
+    [
+     194.0,
+     280.0,
+     230.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.91,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 42.0,
+   "file": "images/000042.000.png",
+   "gt": [
+    [
+     216.0,
+     280.0,
+     238.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.69,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 42.2,
+   "file": "images/000042.200.png",
+   "gt": [
+    [
+     225.0,
+     280.0,
+     260.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.47,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 42.4,
+   "file": "images/000042.400.png",
+   "gt": [
+    [
+     231.0,
+     279.0,
+     269.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.25,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 42.6,
+   "file": "images/000042.600.png",
+   "gt": [
+    [
+     255.0,
+     278.0,
+     276.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.03,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 42.8,
+   "file": "images/000042.800.png",
+   "gt": [
+    [
+     265.0,
+     278.0,
+     298.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.81,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 43.0,
+   "file": "images/000043.000.png",
+   "gt": [
+    [
+     271.0,
+     278.0,
+     309.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.59,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 43.2,
+   "file": "images/000043.200.png",
+   "gt": [
+    [
+     290.0,
+     278.0,
+     315.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.37,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 43.4,
+   "file": "images/000043.400.png",
+   "gt": [
+    [
+     304.0,
+     279.0,
+     333.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.15,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 43.6,
+   "file": "images/000043.600.png",
+   "gt": [
+    [
+     306.0,
+     279.0,
+     347.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 43.8,
+   "file": "images/000043.800.png",
+   "gt": [
+    [
+     326.0,
+     279.0,
+     351.0,
+     357.0
+    ]
+   ],
+   "actor_y": -0.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 44.0,
+   "file": "images/000044.000.png",
+   "gt": [
+    [
+     342.0,
+     278.0,
+     370.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.51,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 44.2,
+   "file": "images/000044.200.png",
+   "gt": [
+    [
+     345.0,
+     278.0,
+     386.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.73,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 44.4,
+   "file": "images/000044.400.png",
+   "gt": [
+    [
+     361.0,
+     278.0,
+     389.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.95,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 44.6,
+   "file": "images/000044.600.png",
+   "gt": [
+    [
+     381.0,
+     278.0,
+     406.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.17,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 44.8,
+   "file": "images/000044.800.png",
+   "gt": [
+    [
+     384.0,
+     277.0,
+     427.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.39,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 45.0,
+   "file": "images/000045.000.png",
+   "gt": [
+    [
+     399.0,
+     277.0,
+     429.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.61,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 45.2,
+   "file": "images/000045.200.png",
+   "gt": [
+    [
+     420.0,
+     276.0,
+     446.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.83,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 45.4,
+   "file": "images/000045.400.png",
+   "gt": [
+    [
+     423.0,
+     276.0,
+     466.0,
+     355.0
+    ]
+   ],
+   "actor_y": -2.05,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 45.6,
+   "file": "images/000045.600.png",
+   "gt": [
+    [
+     434.0,
+     277.0,
+     467.0,
+     355.0
+    ]
+   ],
+   "actor_y": -2.27,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 45.8,
+   "file": "images/000045.800.png",
+   "gt": [
+    [
+     460.0,
+     277.0,
+     481.0,
+     355.0
+    ]
+   ],
+   "actor_y": -2.49,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 46.0,
+   "file": "images/000046.000.png",
+   "gt": [
+    [
+     462.0,
+     278.0,
+     504.0,
+     355.0
+    ]
+   ],
+   "actor_y": -2.71,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 46.2,
+   "file": "images/000046.200.png",
+   "gt": [
+    [
+     473.0,
+     278.0,
+     508.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.93,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 46.4,
+   "file": "images/000046.400.png",
+   "gt": [
+    [
+     498.0,
+     278.0,
+     522.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.15,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 46.6,
+   "file": "images/000046.600.png",
+   "gt": [
+    [
+     500.0,
+     278.0,
+     544.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.37,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 46.8,
+   "file": "images/000046.800.png",
+   "gt": [
+    [
+     506.0,
+     278.0,
+     545.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.59,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 47.0,
+   "file": "images/000047.000.png",
+   "gt": [
+    [
+     529.0,
+     278.0,
+     552.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.81,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 47.2,
+   "file": "images/000047.200.png",
+   "gt": [
+    [
+     536.0,
+     279.0,
+     574.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.03,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 47.4,
+   "file": "images/000047.400.png",
+   "gt": [
+    [
+     541.0,
+     279.0,
+     581.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.25,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 47.6,
+   "file": "images/000047.600.png",
+   "gt": [
+    [
+     564.0,
+     279.0,
+     590.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.47,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 47.8,
+   "file": "images/000047.800.png",
+   "gt": [
+    [
+     569.0,
+     279.0,
+     609.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.69,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 48.0,
+   "file": "images/000048.000.png",
+   "gt": [
+    [
+     570.0,
+     279.0,
+     614.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.91,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 48.2,
+   "file": "images/000048.200.png",
+   "gt": [
+    [
+     588.0,
+     279.0,
+     615.0,
+     358.0
+    ]
+   ],
+   "actor_y": -5.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 48.4,
+   "file": "images/000048.400.png",
+   "gt": [
+    [
+     601.0,
+     280.0,
+     634.0,
+     358.0
+    ]
+   ],
+   "actor_y": -5.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 48.6,
+   "file": "images/000048.600.png",
+   "gt": [
+    [
+     603.0,
+     280.0,
+     640.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 48.8,
+   "file": "images/000048.800.png",
+   "gt": [
+    [
+     622.0,
+     280.0,
+     640.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 49.0,
+   "file": "images/000049.000.png",
+   "gt": [
+    [
+     632.0,
+     291.0,
+     640.0,
+     358.0
+    ]
+   ],
+   "actor_y": -6.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 49.2,
+   "file": "images/000049.200.png",
+   "gt": [
+    [
+     631.0,
+     336.0,
+     640.0,
+     357.0
+    ]
+   ],
+   "actor_y": -6.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 49.4,
+   "file": "images/000049.400.png",
+   "gt": [],
+   "actor_y": -6.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 49.6,
+   "file": "images/000049.600.png",
+   "gt": [],
+   "actor_y": -6.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 49.8,
+   "file": "images/000049.800.png",
+   "gt": [],
+   "actor_y": -6.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 50.0,
+   "file": "images/000050.000.png",
+   "gt": [],
+   "actor_y": -7.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 50.2,
+   "file": "images/000050.200.png",
+   "gt": [],
+   "actor_y": -7.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 50.4,
+   "file": "images/000050.400.png",
+   "gt": [],
+   "actor_y": -7.55,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 50.6,
+   "file": "images/000050.600.png",
+   "gt": [],
+   "actor_y": -7.77,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 50.8,
+   "file": "images/000050.800.png",
+   "gt": [],
+   "actor_y": -7.99,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 51.0,
+   "file": "images/000051.000.png",
+   "gt": [],
+   "actor_y": -8.21,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 51.2,
+   "file": "images/000051.200.png",
+   "gt": [],
+   "actor_y": -8.43,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 51.4,
+   "file": "images/000051.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 51.6,
+   "file": "images/000051.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 51.8,
+   "file": "images/000051.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 52.0,
+   "file": "images/000052.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 52.2,
+   "file": "images/000052.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 52.4,
+   "file": "images/000052.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 52.6,
+   "file": "images/000052.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 52.8,
+   "file": "images/000052.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 53.0,
+   "file": "images/000053.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 53.2,
+   "file": "images/000053.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 53.4,
+   "file": "images/000053.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 53.6,
+   "file": "images/000053.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 53.8,
+   "file": "images/000053.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 54.0,
+   "file": "images/000054.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 54.2,
+   "file": "images/000054.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 54.4,
+   "file": "images/000054.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 54.6,
+   "file": "images/000054.600.png",
+   "gt": [],
+   "actor_y": -8.46,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 54.8,
+   "file": "images/000054.800.png",
+   "gt": [],
+   "actor_y": -8.24,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 55.0,
+   "file": "images/000055.000.png",
+   "gt": [],
+   "actor_y": -8.02,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 55.2,
+   "file": "images/000055.200.png",
+   "gt": [],
+   "actor_y": -7.8,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 55.4,
+   "file": "images/000055.400.png",
+   "gt": [],
+   "actor_y": -7.58,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 55.6,
+   "file": "images/000055.600.png",
+   "gt": [],
+   "actor_y": -7.36,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 55.8,
+   "file": "images/000055.800.png",
+   "gt": [],
+   "actor_y": -7.14,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 56.0,
+   "file": "images/000056.000.png",
+   "gt": [],
+   "actor_y": -6.92,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 56.2,
+   "file": "images/000056.200.png",
+   "gt": [],
+   "actor_y": -6.7,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 56.4,
+   "file": "images/000056.400.png",
+   "gt": [
+    [
+     638.0,
+     317.0,
+     640.0,
+     339.0
+    ]
+   ],
+   "actor_y": -6.48,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 56.6,
+   "file": "images/000056.600.png",
+   "gt": [
+    [
+     623.0,
+     280.0,
+     640.0,
+     359.0
+    ]
+   ],
+   "actor_y": -6.26,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 56.8,
+   "file": "images/000056.800.png",
+   "gt": [
+    [
+     608.0,
+     279.0,
+     640.0,
+     358.0
+    ]
+   ],
+   "actor_y": -6.04,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 57.0,
+   "file": "images/000057.000.png",
+   "gt": [
+    [
+     600.0,
+     278.0,
+     633.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.82,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 57.2,
+   "file": "images/000057.200.png",
+   "gt": [
+    [
+     590.0,
+     277.0,
+     620.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.6,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 57.4,
+   "file": "images/000057.400.png",
+   "gt": [
+    [
+     573.0,
+     277.0,
+     612.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.38,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 57.6,
+   "file": "images/000057.600.png",
+   "gt": [
+    [
+     571.0,
+     276.0,
+     605.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.16,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 57.8,
+   "file": "images/000057.800.png",
+   "gt": [
+    [
+     559.0,
+     275.0,
+     584.0,
+     354.0
+    ]
+   ],
+   "actor_y": -4.94,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 58.0,
+   "file": "images/000058.000.png",
+   "gt": [
+    [
+     541.0,
+     275.0,
+     575.0,
+     354.0
+    ]
+   ],
+   "actor_y": -4.72,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 58.2,
+   "file": "images/000058.200.png",
+   "gt": [
+    [
+     531.0,
+     274.0,
+     566.0,
+     353.0
+    ]
+   ],
+   "actor_y": -4.5,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 58.4,
+   "file": "images/000058.400.png",
+   "gt": [
+    [
+     521.0,
+     274.0,
+     548.0,
+     353.0
+    ]
+   ],
+   "actor_y": -4.28,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 58.6,
+   "file": "images/000058.600.png",
+   "gt": [
+    [
+     502.0,
+     275.0,
+     539.0,
+     352.0
+    ]
+   ],
+   "actor_y": -4.06,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 58.8,
+   "file": "images/000058.800.png",
+   "gt": [
+    [
+     496.0,
+     275.0,
+     535.0,
+     353.0
+    ]
+   ],
+   "actor_y": -3.84,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 59.0,
+   "file": "images/000059.000.png",
+   "gt": [
+    [
+     491.0,
+     275.0,
+     515.0,
+     354.0
+    ]
+   ],
+   "actor_y": -3.62,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 59.2,
+   "file": "images/000059.200.png",
+   "gt": [
+    [
+     471.0,
+     276.0,
+     501.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 59.4,
+   "file": "images/000059.400.png",
+   "gt": [
+    [
+     457.0,
+     277.0,
+     495.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 59.6,
+   "file": "images/000059.600.png",
+   "gt": [
+    [
+     450.0,
+     277.0,
+     474.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 59.8,
+   "file": "images/000059.800.png",
+   "gt": [
+    [
+     430.0,
+     278.0,
+     463.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 60.0,
+   "file": "images/000060.000.png",
+   "gt": [
+    [
+     419.0,
+     278.0,
+     460.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 60.2,
+   "file": "images/000060.200.png",
+   "gt": [
+    [
+     416.0,
+     279.0,
+     444.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 60.4,
+   "file": "images/000060.400.png",
+   "gt": [
+    [
+     400.0,
+     280.0,
+     425.0,
+     359.0
+    ]
+   ],
+   "actor_y": -2.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 60.6,
+   "file": "images/000060.600.png",
+   "gt": [
+    [
+     381.0,
+     280.0,
+     422.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 60.8,
+   "file": "images/000060.800.png",
+   "gt": [
+    [
+     378.0,
+     280.0,
+     405.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 61.0,
+   "file": "images/000061.000.png",
+   "gt": [
+    [
+     362.0,
+     280.0,
+     389.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 61.2,
+   "file": "images/000061.200.png",
+   "gt": [
+    [
+     346.0,
+     280.0,
+     387.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 61.4,
+   "file": "images/000061.400.png",
+   "gt": [
+    [
+     346.0,
+     280.0,
+     376.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.98,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 61.6,
+   "file": "images/000061.600.png",
+   "gt": [
+    [
+     332.0,
+     280.0,
+     355.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.76,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 61.8,
+   "file": "images/000061.800.png",
+   "gt": [
+    [
+     314.0,
+     280.0,
+     355.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.54,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 62.0,
+   "file": "images/000062.000.png",
+   "gt": [
+    [
+     315.0,
+     279.0,
+     345.0,
+     357.0
+    ]
+   ],
+   "actor_y": -0.32,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 62.2,
+   "file": "images/000062.200.png",
+   "gt": [
+    [
+     304.0,
+     278.0,
+     326.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.1,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 62.4,
+   "file": "images/000062.400.png",
+   "gt": [
+    [
+     293.0,
+     277.0,
+     327.0,
+     355.0
+    ]
+   ],
+   "actor_y": 0.12,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 62.6,
+   "file": "images/000062.600.png",
+   "gt": [
+    [
+     279.0,
+     276.0,
+     299.0,
+     354.0
+    ]
+   ],
+   "actor_y": 0.34,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 62.8,
+   "file": "images/000062.800.png",
+   "gt": [
+    [
+     256.0,
+     276.0,
+     295.0,
+     354.0
+    ]
+   ],
+   "actor_y": 0.56,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 63.0,
+   "file": "images/000063.000.png",
+   "gt": [
+    [
+     250.0,
+     276.0,
+     287.0,
+     354.0
+    ]
+   ],
+   "actor_y": 0.78,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 63.2,
+   "file": "images/000063.200.png",
+   "gt": [
+    [
+     240.0,
+     276.0,
+     263.0,
+     354.0
+    ]
+   ],
+   "actor_y": 1.0,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 63.4,
+   "file": "images/000063.400.png",
+   "gt": [
+    [
+     218.0,
+     276.0,
+     254.0,
+     354.0
+    ]
+   ],
+   "actor_y": 1.22,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 63.6,
+   "file": "images/000063.600.png",
+   "gt": [
+    [
+     210.0,
+     276.0,
+     249.0,
+     355.0
+    ]
+   ],
+   "actor_y": 1.44,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 63.8,
+   "file": "images/000063.800.png",
+   "gt": [
+    [
+     204.0,
+     277.0,
+     226.0,
+     355.0
+    ]
+   ],
+   "actor_y": 1.66,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 64.0,
+   "file": "images/000064.000.png",
+   "gt": [
+    [
+     182.0,
+     278.0,
+     216.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.88,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 64.2,
+   "file": "images/000064.200.png",
+   "gt": [
+    [
+     173.0,
+     279.0,
+     213.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.1,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 64.4,
+   "file": "images/000064.400.png",
+   "gt": [
+    [
+     167.0,
+     280.0,
+     194.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.32,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 64.6,
+   "file": "images/000064.600.png",
+   "gt": [
+    [
+     151.0,
+     280.0,
+     181.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.54,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 64.8,
+   "file": "images/000064.800.png",
+   "gt": [
+    [
+     138.0,
+     281.0,
+     181.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.76,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 65.0,
+   "file": "images/000065.000.png",
+   "gt": [
+    [
+     135.0,
+     281.0,
+     163.0,
+     361.0
+    ]
+   ],
+   "actor_y": 2.98,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 65.2,
+   "file": "images/000065.200.png",
+   "gt": [
+    [
+     120.0,
+     282.0,
+     148.0,
+     361.0
+    ]
+   ],
+   "actor_y": 3.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 65.4,
+   "file": "images/000065.400.png",
+   "gt": [
+    [
+     106.0,
+     282.0,
+     147.0,
+     362.0
+    ]
+   ],
+   "actor_y": 3.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 65.6,
+   "file": "images/000065.600.png",
+   "gt": [
+    [
+     101.0,
+     282.0,
+     134.0,
+     362.0
+    ]
+   ],
+   "actor_y": 3.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 65.8,
+   "file": "images/000065.800.png",
+   "gt": [
+    [
+     92.0,
+     282.0,
+     118.0,
+     362.0
+    ]
+   ],
+   "actor_y": 3.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 66.0,
+   "file": "images/000066.000.png",
+   "gt": [
+    [
+     77.0,
+     282.0,
+     120.0,
+     361.0
+    ]
+   ],
+   "actor_y": 4.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 66.2,
+   "file": "images/000066.200.png",
+   "gt": [
+    [
+     79.0,
+     281.0,
+     112.0,
+     361.0
+    ]
+   ],
+   "actor_y": 4.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 66.4,
+   "file": "images/000066.400.png",
+   "gt": [
+    [
+     69.0,
+     280.0,
+     96.0,
+     360.0
+    ]
+   ],
+   "actor_y": 4.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 66.6,
+   "file": "images/000066.600.png",
+   "gt": [
+    [
+     56.0,
+     279.0,
+     97.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 66.8,
+   "file": "images/000066.800.png",
+   "gt": [
+    [
+     54.0,
+     279.0,
+     91.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 67.0,
+   "file": "images/000067.000.png",
+   "gt": [
+    [
+     47.0,
+     279.0,
+     81.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 67.2,
+   "file": "images/000067.200.png",
+   "gt": [
+    [
+     41.0,
+     279.0,
+     75.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 67.4,
+   "file": "images/000067.400.png",
+   "gt": [
+    [
+     37.0,
+     279.0,
+     72.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 67.6,
+   "file": "images/000067.600.png",
+   "gt": [
+    [
+     36.0,
+     279.0,
+     71.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 67.8,
+   "file": "images/000067.800.png",
+   "gt": [
+    [
+     37.0,
+     279.0,
+     72.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 68.0,
+   "file": "images/000068.000.png",
+   "gt": [
+    [
+     39.0,
+     278.0,
+     74.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 68.2,
+   "file": "images/000068.200.png",
+   "gt": [
+    [
+     42.0,
+     279.0,
+     77.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 68.4,
+   "file": "images/000068.400.png",
+   "gt": [
+    [
+     45.0,
+     279.0,
+     80.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 68.6,
+   "file": "images/000068.600.png",
+   "gt": [
+    [
+     49.0,
+     280.0,
+     84.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 68.8,
+   "file": "images/000068.800.png",
+   "gt": [
+    [
+     52.0,
+     280.0,
+     87.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 69.0,
+   "file": "images/000069.000.png",
+   "gt": [
+    [
+     54.0,
+     281.0,
+     89.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 69.2,
+   "file": "images/000069.200.png",
+   "gt": [
+    [
+     55.0,
+     280.0,
+     90.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 69.4,
+   "file": "images/000069.400.png",
+   "gt": [
+    [
+     56.0,
+     280.0,
+     91.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 69.6,
+   "file": "images/000069.600.png",
+   "gt": [
+    [
+     39.0,
+     279.0,
+     74.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 69.8,
+   "file": "images/000069.800.png",
+   "gt": [
+    [
+     20.0,
+     279.0,
+     55.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 70.0,
+   "file": "images/000070.000.png",
+   "gt": [
+    [
+     31.0,
+     279.0,
+     65.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 70.2,
+   "file": "images/000070.200.png",
+   "gt": [
+    [
+     65.0,
+     278.0,
+     93.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.93,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 70.4,
+   "file": "images/000070.400.png",
+   "gt": [
+    [
+     72.0,
+     278.0,
+     103.0,
+     356.0
+    ]
+   ],
+   "actor_y": 4.71,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 70.6,
+   "file": "images/000070.600.png",
+   "gt": [
+    [
+     67.0,
+     277.0,
+     110.0,
+     356.0
+    ]
+   ],
+   "actor_y": 4.49,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 70.8,
+   "file": "images/000070.800.png",
+   "gt": [
+    [
+     83.0,
+     277.0,
+     110.0,
+     356.0
+    ]
+   ],
+   "actor_y": 4.27,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 71.0,
+   "file": "images/000071.000.png",
+   "gt": [
+    [
+     95.0,
+     277.0,
+     123.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.05,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 71.2,
+   "file": "images/000071.200.png",
+   "gt": [
+    [
+     96.0,
+     278.0,
+     135.0,
+     358.0
+    ]
+   ],
+   "actor_y": 3.83,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 71.4,
+   "file": "images/000071.400.png",
+   "gt": [
+    [
+     109.0,
+     278.0,
+     139.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.61,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 71.6,
+   "file": "images/000071.600.png",
+   "gt": [
+    [
+     122.0,
+     278.0,
+     149.0,
+     356.0
+    ]
+   ],
+   "actor_y": 3.39,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 71.8,
+   "file": "images/000071.800.png",
+   "gt": [
+    [
+     124.0,
+     278.0,
+     164.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.17,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 72.0,
+   "file": "images/000072.000.png",
+   "gt": [
+    [
+     135.0,
+     278.0,
+     165.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.95,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 72.2,
+   "file": "images/000072.200.png",
+   "gt": [
+    [
+     153.0,
+     277.0,
+     178.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.73,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 72.4,
+   "file": "images/000072.400.png",
+   "gt": [
+    [
+     158.0,
+     277.0,
+     194.0,
+     356.0
+    ]
+   ],
+   "actor_y": 2.51,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 72.6,
+   "file": "images/000072.600.png",
+   "gt": [
+    [
+     170.0,
+     276.0,
+     202.0,
+     355.0
+    ]
+   ],
+   "actor_y": 2.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 72.8,
+   "file": "images/000072.800.png",
+   "gt": [
+    [
+     188.0,
+     275.0,
+     212.0,
+     353.0
+    ]
+   ],
+   "actor_y": 2.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 73.0,
+   "file": "images/000073.000.png",
+   "gt": [
+    [
+     194.0,
+     275.0,
+     233.0,
+     354.0
+    ]
+   ],
+   "actor_y": 1.85,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 73.2,
+   "file": "images/000073.200.png",
+   "gt": [
+    [
+     203.0,
+     276.0,
+     236.0,
+     355.0
+    ]
+   ],
+   "actor_y": 1.63,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 73.4,
+   "file": "images/000073.400.png",
+   "gt": [
+    [
+     226.0,
+     277.0,
+     247.0,
+     356.0
+    ]
+   ],
+   "actor_y": 1.41,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 73.6,
+   "file": "images/000073.600.png",
+   "gt": [
+    [
+     233.0,
+     277.0,
+     270.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.19,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 73.8,
+   "file": "images/000073.800.png",
+   "gt": [
+    [
+     242.0,
+     278.0,
+     277.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.97,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 74.0,
+   "file": "images/000074.000.png",
+   "gt": [
+    [
+     265.0,
+     279.0,
+     287.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.75,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 74.2,
+   "file": "images/000074.200.png",
+   "gt": [
+    [
+     272.0,
+     279.0,
+     309.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.53,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 74.4,
+   "file": "images/000074.400.png",
+   "gt": [
+    [
+     278.0,
+     278.0,
+     316.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.31,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 74.6,
+   "file": "images/000074.600.png",
+   "gt": [
+    [
+     303.0,
+     278.0,
+     324.0,
+     356.0
+    ]
+   ],
+   "actor_y": 0.09,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 74.8,
+   "file": "images/000074.800.png",
+   "gt": [
+    [
+     312.0,
+     277.0,
+     348.0,
+     357.0
+    ]
+   ],
+   "actor_y": -0.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 75.0,
+   "file": "images/000075.000.png",
+   "gt": [
+    [
+     317.0,
+     277.0,
+     356.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 75.2,
+   "file": "images/000075.200.png",
+   "gt": [
+    [
+     337.0,
+     276.0,
+     361.0,
+     354.0
+    ]
+   ],
+   "actor_y": -0.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 75.4,
+   "file": "images/000075.400.png",
+   "gt": [
+    [
+     351.0,
+     276.0,
+     382.0,
+     354.0
+    ]
+   ],
+   "actor_y": -0.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 75.6,
+   "file": "images/000075.600.png",
+   "gt": [
+    [
+     354.0,
+     276.0,
+     396.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 75.8,
+   "file": "images/000075.800.png",
+   "gt": [
+    [
+     375.0,
+     277.0,
+     400.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 76.0,
+   "file": "images/000076.000.png",
+   "gt": [
+    [
+     390.0,
+     278.0,
+     420.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 76.2,
+   "file": "images/000076.200.png",
+   "gt": [
+    [
+     393.0,
+     278.0,
+     435.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 76.4,
+   "file": "images/000076.400.png",
+   "gt": [
+    [
+     408.0,
+     278.0,
+     437.0,
+     356.0
+    ]
+   ],
+   "actor_y": -1.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 76.6,
+   "file": "images/000076.600.png",
+   "gt": [
+    [
+     428.0,
+     278.0,
+     453.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 76.8,
+   "file": "images/000076.800.png",
+   "gt": [
+    [
+     430.0,
+     279.0,
+     473.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 77.0,
+   "file": "images/000077.000.png",
+   "gt": [
+    [
+     446.0,
+     278.0,
+     475.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.55,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 77.2,
+   "file": "images/000077.200.png",
+   "gt": [
+    [
+     463.0,
+     278.0,
+     491.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.77,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 77.4,
+   "file": "images/000077.400.png",
+   "gt": [
+    [
+     464.0,
+     278.0,
+     507.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.99,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 77.6,
+   "file": "images/000077.600.png",
+   "gt": [
+    [
+     473.0,
+     278.0,
+     506.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.21,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 77.8,
+   "file": "images/000077.800.png",
+   "gt": [
+    [
+     495.0,
+     278.0,
+     516.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.43,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 78.0,
+   "file": "images/000078.000.png",
+   "gt": [
+    [
+     494.0,
+     279.0,
+     535.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.65,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 78.2,
+   "file": "images/000078.200.png",
+   "gt": [
+    [
+     502.0,
+     280.0,
+     536.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.87,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 78.4,
+   "file": "images/000078.400.png",
+   "gt": [
+    [
+     518.0,
+     280.0,
+     545.0,
+     359.0
+    ]
+   ],
+   "actor_y": -4.09,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 78.6,
+   "file": "images/000078.600.png",
+   "gt": [
+    [
+     517.0,
+     280.0,
+     560.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.31,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 78.8,
+   "file": "images/000078.800.png",
+   "gt": [
+    [
+     518.0,
+     280.0,
+     555.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.53,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 79.0,
+   "file": "images/000079.000.png",
+   "gt": [
+    [
+     535.0,
+     279.0,
+     558.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.75,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 79.2,
+   "file": "images/000079.200.png",
+   "gt": [
+    [
+     536.0,
+     279.0,
+     573.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.97,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 79.4,
+   "file": "images/000079.400.png",
+   "gt": [
+    [
+     549.0,
+     279.0,
+     588.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 79.6,
+   "file": "images/000079.600.png",
+   "gt": [
+    [
+     560.0,
+     279.0,
+     600.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 79.8,
+   "file": "images/000079.800.png",
+   "gt": [
+    [
+     566.0,
+     279.0,
+     607.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 80.0,
+   "file": "images/000080.000.png",
+   "gt": [
+    [
+     568.0,
+     279.0,
+     610.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 80.2,
+   "file": "images/000080.200.png",
+   "gt": [
+    [
+     567.0,
+     278.0,
+     610.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 80.4,
+   "file": "images/000080.400.png",
+   "gt": [
+    [
+     564.0,
+     278.0,
+     607.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 80.6,
+   "file": "images/000080.600.png",
+   "gt": [
+    [
+     559.0,
+     277.0,
+     602.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 80.8,
+   "file": "images/000080.800.png",
+   "gt": [
+    [
+     553.0,
+     277.0,
+     596.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 81.0,
+   "file": "images/000081.000.png",
+   "gt": [
+    [
+     547.0,
+     276.0,
+     590.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 81.2,
+   "file": "images/000081.200.png",
+   "gt": [
+    [
+     541.0,
+     277.0,
+     584.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 81.4,
+   "file": "images/000081.400.png",
+   "gt": [
+    [
+     536.0,
+     277.0,
+     579.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 81.6,
+   "file": "images/000081.600.png",
+   "gt": [
+    [
+     534.0,
+     278.0,
+     575.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 81.8,
+   "file": "images/000081.800.png",
+   "gt": [
+    [
+     536.0,
+     278.0,
+     580.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 82.0,
+   "file": "images/000082.000.png",
+   "gt": [
+    [
+     558.0,
+     279.0,
+     602.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 82.2,
+   "file": "images/000082.200.png",
+   "gt": [
+    [
+     581.0,
+     279.0,
+     620.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 82.4,
+   "file": "images/000082.400.png",
+   "gt": [
+    [
+     574.0,
+     280.0,
+     616.0,
+     360.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 82.6,
+   "file": "images/000082.600.png",
+   "gt": [
+    [
+     527.0,
+     280.0,
+     568.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.92,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 82.8,
+   "file": "images/000082.800.png",
+   "gt": [
+    [
+     528.0,
+     279.0,
+     558.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.7,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 83.0,
+   "file": "images/000083.000.png",
+   "gt": [
+    [
+     519.0,
+     279.0,
+     547.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.48,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 83.2,
+   "file": "images/000083.200.png",
+   "gt": [
+    [
+     508.0,
+     279.0,
+     550.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.26,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 83.4,
+   "file": "images/000083.400.png",
+   "gt": [
+    [
+     510.0,
+     279.0,
+     544.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.04,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 83.6,
+   "file": "images/000083.600.png",
+   "gt": [
+    [
+     501.0,
+     279.0,
+     524.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.82,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 83.8,
+   "file": "images/000083.800.png",
+   "gt": [
+    [
+     485.0,
+     279.0,
+     524.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.6,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 84.0,
+   "file": "images/000084.000.png",
+   "gt": [
+    [
+     482.0,
+     278.0,
+     514.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.38,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 84.2,
+   "file": "images/000084.200.png",
+   "gt": [
+    [
+     472.0,
+     279.0,
+     499.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.16,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 84.4,
+   "file": "images/000084.400.png",
+   "gt": [
+    [
+     456.0,
+     279.0,
+     496.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.94,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 84.6,
+   "file": "images/000084.600.png",
+   "gt": [
+    [
+     457.0,
+     278.0,
+     492.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.72,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 84.8,
+   "file": "images/000084.800.png",
+   "gt": [
+    [
+     450.0,
+     278.0,
+     471.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.5,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 85.0,
+   "file": "images/000085.000.png",
+   "gt": [
+    [
+     431.0,
+     278.0,
+     466.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.28,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 85.2,
+   "file": "images/000085.200.png",
+   "gt": [
+    [
+     424.0,
+     278.0,
+     458.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.06,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 85.4,
+   "file": "images/000085.400.png",
+   "gt": [
+    [
+     414.0,
+     278.0,
+     439.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.84,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 85.6,
+   "file": "images/000085.600.png",
+   "gt": [
+    [
+     395.0,
+     279.0,
+     433.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.62,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 85.8,
+   "file": "images/000085.800.png",
+   "gt": [
+    [
+     390.0,
+     279.0,
+     429.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 86.0,
+   "file": "images/000086.000.png",
+   "gt": [
+    [
+     387.0,
+     279.0,
+     409.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 86.2,
+   "file": "images/000086.200.png",
+   "gt": [
+    [
+     366.0,
+     279.0,
+     396.0,
+     360.0
+    ]
+   ],
+   "actor_y": -0.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 86.4,
+   "file": "images/000086.400.png",
+   "gt": [
+    [
+     354.0,
+     280.0,
+     392.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 86.6,
+   "file": "images/000086.600.png",
+   "gt": [
+    [
+     347.0,
+     280.0,
+     371.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 86.8,
+   "file": "images/000086.800.png",
+   "gt": [
+    [
+     328.0,
+     280.0,
+     360.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 87.0,
+   "file": "images/000087.000.png",
+   "gt": [
+    [
+     316.0,
+     280.0,
+     357.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 87.2,
+   "file": "images/000087.200.png",
+   "gt": [
+    [
+     313.0,
+     279.0,
+     340.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.14,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 87.4,
+   "file": "images/000087.400.png",
+   "gt": [
+    [
+     296.0,
+     279.0,
+     321.0,
+     359.0
+    ]
+   ],
+   "actor_y": 0.36,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 87.6,
+   "file": "images/000087.600.png",
+   "gt": [
+    [
+     276.0,
+     279.0,
+     317.0,
+     359.0
+    ]
+   ],
+   "actor_y": 0.58,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 87.8,
+   "file": "images/000087.800.png",
+   "gt": [
+    [
+     273.0,
+     279.0,
+     299.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.8,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 88.0,
+   "file": "images/000088.000.png",
+   "gt": [
+    [
+     255.0,
+     279.0,
+     282.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.02,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 88.2,
+   "file": "images/000088.200.png",
+   "gt": [
+    [
+     236.0,
+     279.0,
+     278.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.24,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 88.4,
+   "file": "images/000088.400.png",
+   "gt": [
+    [
+     234.0,
+     279.0,
+     264.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.46,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 88.6,
+   "file": "images/000088.600.png",
+   "gt": [
+    [
+     217.0,
+     279.0,
+     241.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.68,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 88.8,
+   "file": "images/000088.800.png",
+   "gt": [
+    [
+     195.0,
+     279.0,
+     238.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.9,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 89.0,
+   "file": "images/000089.000.png",
+   "gt": [
+    [
+     194.0,
+     279.0,
+     225.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.12,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 89.2,
+   "file": "images/000089.200.png",
+   "gt": [
+    [
+     178.0,
+     280.0,
+     202.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.34,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 89.4,
+   "file": "images/000089.400.png",
+   "gt": [
+    [
+     156.0,
+     280.0,
+     199.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.56,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 89.6,
+   "file": "images/000089.600.png",
+   "gt": [
+    [
+     154.0,
+     280.0,
+     189.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.78,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 89.8,
+   "file": "images/000089.800.png",
+   "gt": [
+    [
+     141.0,
+     280.0,
+     163.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.0,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 90.0,
+   "file": "images/000090.000.png",
+   "gt": [
+    [
+     118.0,
+     280.0,
+     160.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.22,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 90.2,
+   "file": "images/000090.200.png",
+   "gt": [
+    [
+     115.0,
+     280.0,
+     153.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.44,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 90.4,
+   "file": "images/000090.400.png",
+   "gt": [
+    [
+     105.0,
+     280.0,
+     126.0,
+     359.0
+    ]
+   ],
+   "actor_y": 3.66,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 90.6,
+   "file": "images/000090.600.png",
+   "gt": [
+    [
+     81.0,
+     280.0,
+     122.0,
+     358.0
+    ]
+   ],
+   "actor_y": 3.88,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 90.8,
+   "file": "images/000090.800.png",
+   "gt": [
+    [
+     75.0,
+     279.0,
+     116.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.1,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 91.0,
+   "file": "images/000091.000.png",
+   "gt": [
+    [
+     68.0,
+     279.0,
+     93.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.32,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 91.2,
+   "file": "images/000091.200.png",
+   "gt": [
+    [
+     47.0,
+     279.0,
+     85.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.54,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 91.4,
+   "file": "images/000091.400.png",
+   "gt": [
+    [
+     39.0,
+     278.0,
+     83.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.76,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 91.6,
+   "file": "images/000091.600.png",
+   "gt": [
+    [
+     35.0,
+     278.0,
+     60.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.98,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 91.8,
+   "file": "images/000091.800.png",
+   "gt": [
+    [
+     15.0,
+     278.0,
+     49.0,
+     357.0
+    ]
+   ],
+   "actor_y": 5.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 92.0,
+   "file": "images/000092.000.png",
+   "gt": [
+    [
+     2.0,
+     279.0,
+     46.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 92.2,
+   "file": "images/000092.200.png",
+   "gt": [
+    [
+     0.0,
+     279.0,
+     29.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 92.4,
+   "file": "images/000092.400.png",
+   "gt": [
+    [
+     0.0,
+     280.0,
+     16.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 92.6,
+   "file": "images/000092.600.png",
+   "gt": [
+    [
+     0.0,
+     291.0,
+     19.0,
+     358.0
+    ]
+   ],
+   "actor_y": 6.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 92.8,
+   "file": "images/000092.800.png",
+   "gt": [],
+   "actor_y": 6.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 93.0,
+   "file": "images/000093.000.png",
+   "gt": [],
+   "actor_y": 6.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 93.2,
+   "file": "images/000093.200.png",
+   "gt": [],
+   "actor_y": 6.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 93.4,
+   "file": "images/000093.400.png",
+   "gt": [],
+   "actor_y": 6.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 93.6,
+   "file": "images/000093.600.png",
+   "gt": [],
+   "actor_y": 7.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 93.8,
+   "file": "images/000093.800.png",
+   "gt": [],
+   "actor_y": 7.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 94.0,
+   "file": "images/000094.000.png",
+   "gt": [],
+   "actor_y": 7.62,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 94.2,
+   "file": "images/000094.200.png",
+   "gt": [],
+   "actor_y": 7.84,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 94.4,
+   "file": "images/000094.400.png",
+   "gt": [],
+   "actor_y": 8.06,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 94.6,
+   "file": "images/000094.600.png",
+   "gt": [],
+   "actor_y": 8.28,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 94.8,
+   "file": "images/000094.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 95.0,
+   "file": "images/000095.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 95.2,
+   "file": "images/000095.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 95.4,
+   "file": "images/000095.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 95.6,
+   "file": "images/000095.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 95.8,
+   "file": "images/000095.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 96.0,
+   "file": "images/000096.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 96.2,
+   "file": "images/000096.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 96.4,
+   "file": "images/000096.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 96.6,
+   "file": "images/000096.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 96.8,
+   "file": "images/000096.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 97.0,
+   "file": "images/000097.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 97.2,
+   "file": "images/000097.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 97.4,
+   "file": "images/000097.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 97.6,
+   "file": "images/000097.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 97.8,
+   "file": "images/000097.800.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 98.0,
+   "file": "images/000098.000.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 98.2,
+   "file": "images/000098.200.png",
+   "gt": [],
+   "actor_y": 8.39,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 98.4,
+   "file": "images/000098.400.png",
+   "gt": [],
+   "actor_y": 8.17,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 98.6,
+   "file": "images/000098.600.png",
+   "gt": [],
+   "actor_y": 7.95,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 98.8,
+   "file": "images/000098.800.png",
+   "gt": [],
+   "actor_y": 7.73,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 99.0,
+   "file": "images/000099.000.png",
+   "gt": [],
+   "actor_y": 7.51,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 99.2,
+   "file": "images/000099.200.png",
+   "gt": [],
+   "actor_y": 7.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 99.4,
+   "file": "images/000099.400.png",
+   "gt": [],
+   "actor_y": 7.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 99.6,
+   "file": "images/000099.600.png",
+   "gt": [],
+   "actor_y": 6.85,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 99.8,
+   "file": "images/000099.800.png",
+   "gt": [],
+   "actor_y": 6.63,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 100.0,
+   "file": "images/000100.000.png",
+   "gt": [],
+   "actor_y": 6.41,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 100.2,
+   "file": "images/000100.200.png",
+   "gt": [
+    [
+     0.0,
+     309.0,
+     10.0,
+     361.0
+    ]
+   ],
+   "actor_y": 6.19,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 100.4,
+   "file": "images/000100.400.png",
+   "gt": [
+    [
+     0.0,
+     291.0,
+     15.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.97,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 100.6,
+   "file": "images/000100.600.png",
+   "gt": [
+    [
+     0.0,
+     280.0,
+     20.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.75,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 100.8,
+   "file": "images/000100.800.png",
+   "gt": [
+    [
+     0.0,
+     280.0,
+     36.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.53,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 101.0,
+   "file": "images/000101.000.png",
+   "gt": [
+    [
+     2.0,
+     280.0,
+     37.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.31,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 101.2,
+   "file": "images/000101.200.png",
+   "gt": [
+    [
+     20.0,
+     280.0,
+     48.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.09,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 101.4,
+   "file": "images/000101.400.png",
+   "gt": [
+    [
+     29.0,
+     280.0,
+     65.0,
+     360.0
+    ]
+   ],
+   "actor_y": 4.87,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 101.6,
+   "file": "images/000101.600.png",
+   "gt": [
+    [
+     37.0,
+     280.0,
+     74.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.65,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 101.8,
+   "file": "images/000101.800.png",
+   "gt": [
+    [
+     52.0,
+     279.0,
+     79.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.43,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 102.0,
+   "file": "images/000102.000.png",
+   "gt": [
+    [
+     62.0,
+     280.0,
+     96.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.21,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 102.2,
+   "file": "images/000102.200.png",
+   "gt": [
+    [
+     65.0,
+     280.0,
+     102.0,
+     359.0
+    ]
+   ],
+   "actor_y": 3.99,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 102.4,
+   "file": "images/000102.400.png",
+   "gt": [
+    [
+     86.0,
+     280.0,
+     110.0,
+     359.0
+    ]
+   ],
+   "actor_y": 3.77,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 102.6,
+   "file": "images/000102.600.png",
+   "gt": [
+    [
+     98.0,
+     280.0,
+     129.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.55,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 102.8,
+   "file": "images/000102.800.png",
+   "gt": [
+    [
+     103.0,
+     280.0,
+     141.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 103.0,
+   "file": "images/000103.000.png",
+   "gt": [
+    [
+     121.0,
+     280.0,
+     147.0,
+     358.0
+    ]
+   ],
+   "actor_y": 3.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 103.2,
+   "file": "images/000103.200.png",
+   "gt": [
+    [
+     133.0,
+     280.0,
+     162.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 103.4,
+   "file": "images/000103.400.png",
+   "gt": [
+    [
+     135.0,
+     280.0,
+     174.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 103.6,
+   "file": "images/000103.600.png",
+   "gt": [
+    [
+     154.0,
+     280.0,
+     180.0,
+     359.0
+    ]
+   ],
+   "actor_y": 2.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 103.8,
+   "file": "images/000103.800.png",
+   "gt": [
+    [
+     171.0,
+     280.0,
+     198.0,
+     361.0
+    ]
+   ],
+   "actor_y": 2.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 104.0,
+   "file": "images/000104.000.png",
+   "gt": [
+    [
+     176.0,
+     280.0,
+     213.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 104.2,
+   "file": "images/000104.200.png",
+   "gt": [
+    [
+     193.0,
+     280.0,
+     222.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 104.4,
+   "file": "images/000104.400.png",
+   "gt": [
+    [
+     211.0,
+     281.0,
+     236.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 104.6,
+   "file": "images/000104.600.png",
+   "gt": [
+    [
+     215.0,
+     281.0,
+     256.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 104.8,
+   "file": "images/000104.800.png",
+   "gt": [
+    [
+     230.0,
+     280.0,
+     259.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 105.0,
+   "file": "images/000105.000.png",
+   "gt": [
+    [
+     252.0,
+     280.0,
+     275.0,
+     360.0
+    ]
+   ],
+   "actor_y": 0.91,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 105.2,
+   "file": "images/000105.200.png",
+   "gt": [
+    [
+     257.0,
+     280.0,
+     296.0,
+     360.0
+    ]
+   ],
+   "actor_y": 0.69,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 105.4,
+   "file": "images/000105.400.png",
+   "gt": [
+    [
+     271.0,
+     280.0,
+     302.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.47,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 105.6,
+   "file": "images/000105.600.png",
+   "gt": [
+    [
+     295.0,
+     279.0,
+     317.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.25,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 105.8,
+   "file": "images/000105.800.png",
+   "gt": [
+    [
+     299.0,
+     278.0,
+     339.0,
+     356.0
+    ]
+   ],
+   "actor_y": 0.03,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 106.0,
+   "file": "images/000106.000.png",
+   "gt": [
+    [
+     310.0,
+     278.0,
+     342.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.19,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 106.2,
+   "file": "images/000106.200.png",
+   "gt": [
+    [
+     335.0,
+     278.0,
+     357.0,
+     357.0
+    ]
+   ],
+   "actor_y": -0.41,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 106.4,
+   "file": "images/000106.400.png",
+   "gt": [
+    [
+     339.0,
+     279.0,
+     380.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.63,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 106.6,
+   "file": "images/000106.600.png",
+   "gt": [
+    [
+     348.0,
+     280.0,
+     382.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.85,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 106.8,
+   "file": "images/000106.800.png",
+   "gt": [
+    [
+     372.0,
+     280.0,
+     394.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 107.0,
+   "file": "images/000107.000.png",
+   "gt": [
+    [
+     379.0,
+     281.0,
+     417.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 107.2,
+   "file": "images/000107.200.png",
+   "gt": [
+    [
+     386.0,
+     281.0,
+     423.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.51,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 107.4,
+   "file": "images/000107.400.png",
+   "gt": [
+    [
+     412.0,
+     281.0,
+     435.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.73,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 107.6,
+   "file": "images/000107.600.png",
+   "gt": [
+    [
+     419.0,
+     281.0,
+     457.0,
+     360.0
+    ]
+   ],
+   "actor_y": -1.95,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 107.8,
+   "file": "images/000107.800.png",
+   "gt": [
+    [
+     423.0,
+     282.0,
+     464.0,
+     361.0
+    ]
+   ],
+   "actor_y": -2.17,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 108.0,
+   "file": "images/000108.000.png",
+   "gt": [
+    [
+     443.0,
+     282.0,
+     467.0,
+     360.0
+    ]
+   ],
+   "actor_y": -2.39,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 108.2,
+   "file": "images/000108.200.png",
+   "gt": [
+    [
+     456.0,
+     282.0,
+     488.0,
+     360.0
+    ]
+   ],
+   "actor_y": -2.61,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 108.4,
+   "file": "images/000108.400.png",
+   "gt": [
+    [
+     459.0,
+     281.0,
+     501.0,
+     359.0
+    ]
+   ],
+   "actor_y": -2.83,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 108.6,
+   "file": "images/000108.600.png",
+   "gt": [
+    [
+     480.0,
+     280.0,
+     506.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.05,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 108.8,
+   "file": "images/000108.800.png",
+   "gt": [
+    [
+     492.0,
+     279.0,
+     526.0,
+     359.0
+    ]
+   ],
+   "actor_y": -3.27,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 109.0,
+   "file": "images/000109.000.png",
+   "gt": [
+    [
+     494.0,
+     279.0,
+     537.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.49,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 109.2,
+   "file": "images/000109.200.png",
+   "gt": [
+    [
+     508.0,
+     279.0,
+     539.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.71,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 109.4,
+   "file": "images/000109.400.png",
+   "gt": [
+    [
+     527.0,
+     279.0,
+     553.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.93,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 109.6,
+   "file": "images/000109.600.png",
+   "gt": [
+    [
+     528.0,
+     279.0,
+     571.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.15,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 109.8,
+   "file": "images/000109.800.png",
+   "gt": [
+    [
+     544.0,
+     280.0,
+     575.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.37,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 110.0,
+   "file": "images/000110.000.png",
+   "gt": [
+    [
+     559.0,
+     280.0,
+     589.0,
+     359.0
+    ]
+   ],
+   "actor_y": -4.59,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 110.2,
+   "file": "images/000110.200.png",
+   "gt": [
+    [
+     560.0,
+     280.0,
+     604.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.81,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 110.4,
+   "file": "images/000110.400.png",
+   "gt": [
+    [
+     569.0,
+     279.0,
+     604.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.03,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 110.6,
+   "file": "images/000110.600.png",
+   "gt": [
+    [
+     591.0,
+     279.0,
+     615.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.25,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 110.8,
+   "file": "images/000110.800.png",
+   "gt": [
+    [
+     592.0,
+     278.0,
+     633.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.47,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 111.0,
+   "file": "images/000111.000.png",
+   "gt": [
+    [
+     602.0,
+     279.0,
+     638.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.69,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 111.2,
+   "file": "images/000111.200.png",
+   "gt": [
+    [
+     618.0,
+     279.0,
+     640.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.91,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 111.4,
+   "file": "images/000111.400.png",
+   "gt": [
+    [
+     620.0,
+     280.0,
+     640.0,
+     357.0
+    ]
+   ],
+   "actor_y": -6.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 111.6,
+   "file": "images/000111.600.png",
+   "gt": [
+    [
+     624.0,
+     291.0,
+     640.0,
+     357.0
+    ]
+   ],
+   "actor_y": -6.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 111.8,
+   "file": "images/000111.800.png",
+   "gt": [],
+   "actor_y": -6.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 112.0,
+   "file": "images/000112.000.png",
+   "gt": [],
+   "actor_y": -6.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 112.2,
+   "file": "images/000112.200.png",
+   "gt": [],
+   "actor_y": -7.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 112.4,
+   "file": "images/000112.400.png",
+   "gt": [],
+   "actor_y": -7.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 112.6,
+   "file": "images/000112.600.png",
+   "gt": [],
+   "actor_y": -7.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 112.8,
+   "file": "images/000112.800.png",
+   "gt": [],
+   "actor_y": -7.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 113.0,
+   "file": "images/000113.000.png",
+   "gt": [],
+   "actor_y": -7.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 113.2,
+   "file": "images/000113.200.png",
+   "gt": [],
+   "actor_y": -8.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 113.4,
+   "file": "images/000113.400.png",
+   "gt": [],
+   "actor_y": -8.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 113.6,
+   "file": "images/000113.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 113.8,
+   "file": "images/000113.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 114.0,
+   "file": "images/000114.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 114.2,
+   "file": "images/000114.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 114.4,
+   "file": "images/000114.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 114.6,
+   "file": "images/000114.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 114.8,
+   "file": "images/000114.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 115.0,
+   "file": "images/000115.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 115.2,
+   "file": "images/000115.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 115.4,
+   "file": "images/000115.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 115.6,
+   "file": "images/000115.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 115.8,
+   "file": "images/000115.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 116.0,
+   "file": "images/000116.000.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 116.2,
+   "file": "images/000116.200.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 116.4,
+   "file": "images/000116.400.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 116.6,
+   "file": "images/000116.600.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 116.8,
+   "file": "images/000116.800.png",
+   "gt": [],
+   "actor_y": -8.5,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 117.0,
+   "file": "images/000117.000.png",
+   "gt": [],
+   "actor_y": -8.34,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 117.2,
+   "file": "images/000117.200.png",
+   "gt": [],
+   "actor_y": -8.12,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 117.4,
+   "file": "images/000117.400.png",
+   "gt": [],
+   "actor_y": -7.9,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 117.6,
+   "file": "images/000117.600.png",
+   "gt": [],
+   "actor_y": -7.68,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 117.8,
+   "file": "images/000117.800.png",
+   "gt": [],
+   "actor_y": -7.46,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 118.0,
+   "file": "images/000118.000.png",
+   "gt": [],
+   "actor_y": -7.24,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 118.2,
+   "file": "images/000118.200.png",
+   "gt": [],
+   "actor_y": -7.02,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 118.4,
+   "file": "images/000118.400.png",
+   "gt": [
+    [
+     628.0,
+     318.0,
+     640.0,
+     357.0
+    ]
+   ],
+   "actor_y": -6.8,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 118.6,
+   "file": "images/000118.600.png",
+   "gt": [
+    [
+     627.0,
+     282.0,
+     640.0,
+     359.0
+    ]
+   ],
+   "actor_y": -6.58,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 118.8,
+   "file": "images/000118.800.png",
+   "gt": [
+    [
+     620.0,
+     282.0,
+     640.0,
+     360.0
+    ]
+   ],
+   "actor_y": -6.36,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 119.0,
+   "file": "images/000119.000.png",
+   "gt": [
+    [
+     603.0,
+     282.0,
+     636.0,
+     362.0
+    ]
+   ],
+   "actor_y": -6.14,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 119.2,
+   "file": "images/000119.200.png",
+   "gt": [
+    [
+     593.0,
+     282.0,
+     629.0,
+     361.0
+    ]
+   ],
+   "actor_y": -5.92,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 119.4,
+   "file": "images/000119.400.png",
+   "gt": [
+    [
+     587.0,
+     281.0,
+     615.0,
+     360.0
+    ]
+   ],
+   "actor_y": -5.7,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 119.6,
+   "file": "images/000119.600.png",
+   "gt": [
+    [
+     571.0,
+     281.0,
+     603.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.48,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 119.8,
+   "file": "images/000119.800.png",
+   "gt": [
+    [
+     561.0,
+     281.0,
+     600.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.26,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 120.0,
+   "file": "images/000120.000.png",
+   "gt": [
+    [
+     557.0,
+     280.0,
+     585.0,
+     358.0
+    ]
+   ],
+   "actor_y": -5.04,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 120.2,
+   "file": "images/000120.200.png",
+   "gt": [
+    [
+     540.0,
+     280.0,
+     568.0,
+     360.0
+    ]
+   ],
+   "actor_y": -4.82,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 120.4,
+   "file": "images/000120.400.png",
+   "gt": [
+    [
+     525.0,
+     280.0,
+     563.0,
+     359.0
+    ]
+   ],
+   "actor_y": -4.6,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 120.6,
+   "file": "images/000120.600.png",
+   "gt": [
+    [
+     518.0,
+     279.0,
+     545.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.38,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 120.8,
+   "file": "images/000120.800.png",
+   "gt": [
+    [
+     504.0,
+     279.0,
+     532.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.16,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 121.0,
+   "file": "images/000121.000.png",
+   "gt": [
+    [
+     489.0,
+     278.0,
+     529.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.94,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 121.2,
+   "file": "images/000121.200.png",
+   "gt": [
+    [
+     486.0,
+     278.0,
+     517.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.72,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 121.4,
+   "file": "images/000121.400.png",
+   "gt": [
+    [
+     471.0,
+     278.0,
+     495.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.5,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 121.6,
+   "file": "images/000121.600.png",
+   "gt": [
+    [
+     452.0,
+     278.0,
+     491.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.28,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 121.8,
+   "file": "images/000121.800.png",
+   "gt": [
+    [
+     446.0,
+     279.0,
+     477.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.06,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 122.0,
+   "file": "images/000122.000.png",
+   "gt": [
+    [
+     432.0,
+     279.0,
+     457.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.84,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 122.2,
+   "file": "images/000122.200.png",
+   "gt": [
+    [
+     413.0,
+     280.0,
+     454.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.62,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 122.4,
+   "file": "images/000122.400.png",
+   "gt": [
+    [
+     412.0,
+     281.0,
+     446.0,
+     359.0
+    ]
+   ],
+   "actor_y": -2.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 122.6,
+   "file": "images/000122.600.png",
+   "gt": [
+    [
+     401.0,
+     281.0,
+     421.0,
+     360.0
+    ]
+   ],
+   "actor_y": -2.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 122.8,
+   "file": "images/000122.800.png",
+   "gt": [
+    [
+     379.0,
+     281.0,
+     418.0,
+     360.0
+    ]
+   ],
+   "actor_y": -1.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 123.0,
+   "file": "images/000123.000.png",
+   "gt": [
+    [
+     376.0,
+     281.0,
+     409.0,
+     360.0
+    ]
+   ],
+   "actor_y": -1.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 123.2,
+   "file": "images/000123.200.png",
+   "gt": [
+    [
+     364.0,
+     281.0,
+     385.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 123.4,
+   "file": "images/000123.400.png",
+   "gt": [
+    [
+     343.0,
+     280.0,
+     383.0,
+     359.0
+    ]
+   ],
+   "actor_y": -1.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 123.6,
+   "file": "images/000123.600.png",
+   "gt": [
+    [
+     340.0,
+     280.0,
+     379.0,
+     358.0
+    ]
+   ],
+   "actor_y": -1.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 123.8,
+   "file": "images/000123.800.png",
+   "gt": [
+    [
+     336.0,
+     279.0,
+     359.0,
+     358.0
+    ]
+   ],
+   "actor_y": -0.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 124.0,
+   "file": "images/000124.000.png",
+   "gt": [
+    [
+     316.0,
+     277.0,
+     351.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 124.2,
+   "file": "images/000124.200.png",
+   "gt": [
+    [
+     309.0,
+     277.0,
+     349.0,
+     355.0
+    ]
+   ],
+   "actor_y": -0.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 124.4,
+   "file": "images/000124.400.png",
+   "gt": [
+    [
+     306.0,
+     276.0,
+     329.0,
+     355.0
+    ]
+   ],
+   "actor_y": -0.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 124.6,
+   "file": "images/000124.600.png",
+   "gt": [
+    [
+     289.0,
+     276.0,
+     331.0,
+     355.0
+    ]
+   ],
+   "actor_y": 0.02,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 124.8,
+   "file": "images/000124.800.png",
+   "gt": [
+    [
+     285.0,
+     277.0,
+     309.0,
+     355.0
+    ]
+   ],
+   "actor_y": 0.24,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 125.0,
+   "file": "images/000125.000.png",
+   "gt": [
+    [
+     264.0,
+     277.0,
+     293.0,
+     356.0
+    ]
+   ],
+   "actor_y": 0.46,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 125.2,
+   "file": "images/000125.200.png",
+   "gt": [
+    [
+     247.0,
+     279.0,
+     288.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.68,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 125.4,
+   "file": "images/000125.400.png",
+   "gt": [
+    [
+     243.0,
+     279.0,
+     272.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.9,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 125.6,
+   "file": "images/000125.600.png",
+   "gt": [
+    [
+     226.0,
+     279.0,
+     252.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.12,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 125.8,
+   "file": "images/000125.800.png",
+   "gt": [
+    [
+     207.0,
+     279.0,
+     250.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.34,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 126.0,
+   "file": "images/000126.000.png",
+   "gt": [
+    [
+     205.0,
+     279.0,
+     235.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.56,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 126.2,
+   "file": "images/000126.200.png",
+   "gt": [
+    [
+     191.0,
+     279.0,
+     214.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.78,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 126.4,
+   "file": "images/000126.400.png",
+   "gt": [
+    [
+     171.0,
+     278.0,
+     212.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.0,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 126.6,
+   "file": "images/000126.600.png",
+   "gt": [
+    [
+     166.0,
+     278.0,
+     201.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.22,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 126.8,
+   "file": "images/000126.800.png",
+   "gt": [
+    [
+     155.0,
+     278.0,
+     178.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.44,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 127.0,
+   "file": "images/000127.000.png",
+   "gt": [
+    [
+     135.0,
+     277.0,
+     177.0,
+     357.0
+    ]
+   ],
+   "actor_y": 2.66,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 127.2,
+   "file": "images/000127.200.png",
+   "gt": [
+    [
+     134.0,
+     277.0,
+     169.0,
+     356.0
+    ]
+   ],
+   "actor_y": 2.88,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 127.4,
+   "file": "images/000127.400.png",
+   "gt": [
+    [
+     125.0,
+     277.0,
+     147.0,
+     356.0
+    ]
+   ],
+   "actor_y": 3.1,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 127.6,
+   "file": "images/000127.600.png",
+   "gt": [
+    [
+     105.0,
+     278.0,
+     145.0,
+     357.0
+    ]
+   ],
+   "actor_y": 3.32,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 127.8,
+   "file": "images/000127.800.png",
+   "gt": [
+    [
+     101.0,
+     279.0,
+     140.0,
+     358.0
+    ]
+   ],
+   "actor_y": 3.54,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 128.0,
+   "file": "images/000128.000.png",
+   "gt": [
+    [
+     97.0,
+     280.0,
+     121.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.76,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 128.2,
+   "file": "images/000128.200.png",
+   "gt": [
+    [
+     79.0,
+     280.0,
+     118.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.98,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 128.4,
+   "file": "images/000128.400.png",
+   "gt": [
+    [
+     78.0,
+     281.0,
+     118.0,
+     361.0
+    ]
+   ],
+   "actor_y": 4.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 128.6,
+   "file": "images/000128.600.png",
+   "gt": [
+    [
+     76.0,
+     281.0,
+     99.0,
+     361.0
+    ]
+   ],
+   "actor_y": 4.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 128.8,
+   "file": "images/000128.800.png",
+   "gt": [
+    [
+     60.0,
+     281.0,
+     95.0,
+     360.0
+    ]
+   ],
+   "actor_y": 4.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 129.0,
+   "file": "images/000129.000.png",
+   "gt": [
+    [
+     54.0,
+     280.0,
+     96.0,
+     360.0
+    ]
+   ],
+   "actor_y": 4.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 129.2,
+   "file": "images/000129.200.png",
+   "gt": [
+    [
+     50.0,
+     280.0,
+     85.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 129.4,
+   "file": "images/000129.400.png",
+   "gt": [
+    [
+     43.0,
+     280.0,
+     78.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 129.6,
+   "file": "images/000129.600.png",
+   "gt": [
+    [
+     38.0,
+     280.0,
+     73.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 129.8,
+   "file": "images/000129.800.png",
+   "gt": [
+    [
+     36.0,
+     279.0,
+     71.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 130.0,
+   "file": "images/000130.000.png",
+   "gt": [
+    [
+     36.0,
+     278.0,
+     71.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 130.2,
+   "file": "images/000130.200.png",
+   "gt": [
+    [
+     37.0,
+     278.0,
+     72.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 130.4,
+   "file": "images/000130.400.png",
+   "gt": [
+    [
+     39.0,
+     278.0,
+     74.0,
+     357.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 130.6,
+   "file": "images/000130.600.png",
+   "gt": [
+    [
+     42.0,
+     278.0,
+     77.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 130.8,
+   "file": "images/000130.800.png",
+   "gt": [
+    [
+     45.0,
+     279.0,
+     80.0,
+     358.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 131.0,
+   "file": "images/000131.000.png",
+   "gt": [
+    [
+     49.0,
+     279.0,
+     84.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 131.2,
+   "file": "images/000131.200.png",
+   "gt": [
+    [
+     51.0,
+     279.0,
+     86.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 131.4,
+   "file": "images/000131.400.png",
+   "gt": [
+    [
+     53.0,
+     279.0,
+     88.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 131.6,
+   "file": "images/000131.600.png",
+   "gt": [
+    [
+     53.0,
+     279.0,
+     88.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 131.8,
+   "file": "images/000131.800.png",
+   "gt": [
+    [
+     48.0,
+     280.0,
+     82.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 132.0,
+   "file": "images/000132.000.png",
+   "gt": [
+    [
+     25.0,
+     280.0,
+     60.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 132.2,
+   "file": "images/000132.200.png",
+   "gt": [
+    [
+     19.0,
+     280.0,
+     55.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 132.4,
+   "file": "images/000132.400.png",
+   "gt": [
+    [
+     47.0,
+     279.0,
+     81.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 132.6,
+   "file": "images/000132.600.png",
+   "gt": [
+    [
+     69.0,
+     279.0,
+     96.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.81,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 132.8,
+   "file": "images/000132.800.png",
+   "gt": [
+    [
+     68.0,
+     278.0,
+     109.0,
+     357.0
+    ]
+   ],
+   "actor_y": 4.59,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 133.0,
+   "file": "images/000133.000.png",
+   "gt": [
+    [
+     71.0,
+     279.0,
+     106.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.37,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 133.2,
+   "file": "images/000133.200.png",
+   "gt": [
+    [
+     88.0,
+     279.0,
+     113.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.15,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 133.4,
+   "file": "images/000133.400.png",
+   "gt": [
+    [
+     91.0,
+     280.0,
+     128.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.93,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 133.6,
+   "file": "images/000133.600.png",
+   "gt": [
+    [
+     97.0,
+     280.0,
+     133.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.71,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 133.8,
+   "file": "images/000133.800.png",
+   "gt": [
+    [
+     112.0,
+     281.0,
+     137.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.49,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 134.0,
+   "file": "images/000134.000.png",
+   "gt": [
+    [
+     118.0,
+     281.0,
+     155.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.27,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 134.2,
+   "file": "images/000134.200.png",
+   "gt": [
+    [
+     121.0,
+     281.0,
+     158.0,
+     361.0
+    ]
+   ],
+   "actor_y": 3.05,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 134.4,
+   "file": "images/000134.400.png",
+   "gt": [
+    [
+     143.0,
+     280.0,
+     164.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.83,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 134.6,
+   "file": "images/000134.600.png",
+   "gt": [
+    [
+     151.0,
+     280.0,
+     183.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.61,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 134.8,
+   "file": "images/000134.800.png",
+   "gt": [
+    [
+     156.0,
+     280.0,
+     193.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.39,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 135.0,
+   "file": "images/000135.000.png",
+   "gt": [
+    [
+     176.0,
+     279.0,
+     200.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.17,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 135.2,
+   "file": "images/000135.200.png",
+   "gt": [
+    [
+     187.0,
+     279.0,
+     217.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.95,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 135.4,
+   "file": "images/000135.400.png",
+   "gt": [
+    [
+     189.0,
+     279.0,
+     229.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.73,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 135.6,
+   "file": "images/000135.600.png",
+   "gt": [
+    [
+     210.0,
+     279.0,
+     234.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.51,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 135.8,
+   "file": "images/000135.800.png",
+   "gt": [
+    [
+     226.0,
+     279.0,
+     253.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.29,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 136.0,
+   "file": "images/000136.000.png",
+   "gt": [
+    [
+     231.0,
+     279.0,
+     269.0,
+     359.0
+    ]
+   ],
+   "actor_y": 1.07,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 136.2,
+   "file": "images/000136.200.png",
+   "gt": [
+    [
+     249.0,
+     279.0,
+     277.0,
+     358.0
+    ]
+   ],
+   "actor_y": 0.85,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 136.4,
+   "file": "images/000136.400.png",
+   "gt": [
+    [
+     267.0,
+     279.0,
+     293.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.63,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 136.6,
+   "file": "images/000136.600.png",
+   "gt": [
+    [
+     271.0,
+     279.0,
+     312.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.41,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 136.8,
+   "file": "images/000136.800.png",
+   "gt": [
+    [
+     287.0,
+     279.0,
+     315.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.19,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 137.0,
+   "file": "images/000137.000.png",
+   "gt": [
+    [
+     308.0,
+     279.0,
+     332.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.03,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 137.2,
+   "file": "images/000137.200.png",
+   "gt": [
+    [
+     312.0,
+     279.0,
+     352.0,
+     359.0
+    ]
+   ],
+   "actor_y": -0.25,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 137.4,
+   "file": "images/000137.400.png",
+   "gt": [
+    [
+     325.0,
+     279.0,
+     355.0,
+     357.0
+    ]
+   ],
+   "actor_y": -0.47,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 137.6,
+   "file": "images/000137.600.png",
+   "gt": [
+    [
+     348.0,
+     279.0,
+     371.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.69,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 137.8,
+   "file": "images/000137.800.png",
+   "gt": [
+    [
+     351.0,
+     278.0,
+     392.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.91,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 138.0,
+   "file": "images/000138.000.png",
+   "gt": [
+    [
+     363.0,
+     278.0,
+     394.0,
+     356.0
+    ]
+   ],
+   "actor_y": -1.13,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 138.2,
+   "file": "images/000138.200.png",
+   "gt": [
+    [
+     386.0,
+     278.0,
+     409.0,
+     356.0
+    ]
+   ],
+   "actor_y": -1.35,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 138.4,
+   "file": "images/000138.400.png",
+   "gt": [
+    [
+     388.0,
+     278.0,
+     430.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.57,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 138.6,
+   "file": "images/000138.600.png",
+   "gt": [
+    [
+     396.0,
+     279.0,
+     430.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.79,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 138.8,
+   "file": "images/000138.800.png",
+   "gt": [
+    [
+     420.0,
+     279.0,
+     441.0,
+     356.0
+    ]
+   ],
+   "actor_y": -2.01,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 139.0,
+   "file": "images/000139.000.png",
+   "gt": [
+    [
+     424.0,
+     279.0,
+     463.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.23,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 139.2,
+   "file": "images/000139.200.png",
+   "gt": [
+    [
+     431.0,
+     280.0,
+     467.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.45,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 139.4,
+   "file": "images/000139.400.png",
+   "gt": [
+    [
+     455.0,
+     280.0,
+     478.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.67,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 139.6,
+   "file": "images/000139.600.png",
+   "gt": [
+    [
+     458.0,
+     280.0,
+     498.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.89,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 139.8,
+   "file": "images/000139.800.png",
+   "gt": [
+    [
+     460.0,
+     280.0,
+     501.0,
+     358.0
+    ]
+   ],
+   "actor_y": -3.11,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 140.0,
+   "file": "images/000140.000.png",
+   "gt": [
+    [
+     478.0,
+     279.0,
+     501.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.33,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 140.2,
+   "file": "images/000140.200.png",
+   "gt": [
+    [
+     488.0,
+     279.0,
+     519.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.55,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 140.4,
+   "file": "images/000140.400.png",
+   "gt": [
+    [
+     488.0,
+     279.0,
+     529.0,
+     357.0
+    ]
+   ],
+   "actor_y": -3.77,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 140.6,
+   "file": "images/000140.600.png",
+   "gt": [
+    [
+     507.0,
+     279.0,
+     532.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.99,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 140.8,
+   "file": "images/000140.800.png",
+   "gt": [
+    [
+     513.0,
+     279.0,
+     548.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.21,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 141.0,
+   "file": "images/000141.000.png",
+   "gt": [
+    [
+     511.0,
+     280.0,
+     554.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.43,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 141.2,
+   "file": "images/000141.200.png",
+   "gt": [
+    [
+     521.0,
+     279.0,
+     551.0,
+     357.0
+    ]
+   ],
+   "actor_y": -4.65,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 141.4,
+   "file": "images/000141.400.png",
+   "gt": [
+    [
+     534.0,
+     279.0,
+     561.0,
+     356.0
+    ]
+   ],
+   "actor_y": -4.87,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 141.6,
+   "file": "images/000141.600.png",
+   "gt": [
+    [
+     538.0,
+     278.0,
+     577.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 141.8,
+   "file": "images/000141.800.png",
+   "gt": [
+    [
+     551.0,
+     277.0,
+     590.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 142.0,
+   "file": "images/000142.000.png",
+   "gt": [
+    [
+     559.0,
+     277.0,
+     599.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 142.2,
+   "file": "images/000142.200.png",
+   "gt": [
+    [
+     563.0,
+     277.0,
+     603.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 142.4,
+   "file": "images/000142.400.png",
+   "gt": [
+    [
+     563.0,
+     276.0,
+     605.0,
+     353.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 142.6,
+   "file": "images/000142.600.png",
+   "gt": [
+    [
+     561.0,
+     276.0,
+     603.0,
+     353.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 142.8,
+   "file": "images/000142.800.png",
+   "gt": [
+    [
+     557.0,
+     277.0,
+     600.0,
+     353.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 143.0,
+   "file": "images/000143.000.png",
+   "gt": [
+    [
+     552.0,
+     277.0,
+     595.0,
+     354.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 143.2,
+   "file": "images/000143.200.png",
+   "gt": [
+    [
+     546.0,
+     278.0,
+     589.0,
+     355.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 143.4,
+   "file": "images/000143.400.png",
+   "gt": [
+    [
+     540.0,
+     279.0,
+     583.0,
+     356.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 143.6,
+   "file": "images/000143.600.png",
+   "gt": [
+    [
+     535.0,
+     280.0,
+     578.0,
+     357.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 143.8,
+   "file": "images/000143.800.png",
+   "gt": [
+    [
+     532.0,
+     281.0,
+     573.0,
+     358.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 144.0,
+   "file": "images/000144.000.png",
+   "gt": [
+    [
+     531.0,
+     281.0,
+     571.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 144.2,
+   "file": "images/000144.200.png",
+   "gt": [
+    [
+     542.0,
+     281.0,
+     587.0,
+     360.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 144.4,
+   "file": "images/000144.400.png",
+   "gt": [
+    [
+     568.0,
+     281.0,
+     608.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 144.6,
+   "file": "images/000144.600.png",
+   "gt": [
+    [
+     575.0,
+     281.0,
+     620.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 144.8,
+   "file": "images/000144.800.png",
+   "gt": [
+    [
+     527.0,
+     281.0,
+     570.0,
+     359.0
+    ]
+   ],
+   "actor_y": -5.0,
+   "phase": "donuyor"
+  },
+  {
+   "stamp": 145.0,
+   "file": "images/000145.000.png",
+   "gt": [
+    [
+     522.0,
+     280.0,
+     558.0,
+     358.0
+    ]
+   ],
+   "actor_y": -4.8,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 145.2,
+   "file": "images/000145.200.png",
+   "gt": [
+    [
+     517.0,
+     278.0,
+     543.0,
+     356.0
+    ]
+   ],
+   "actor_y": -4.58,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 145.4,
+   "file": "images/000145.400.png",
+   "gt": [
+    [
+     502.0,
+     277.0,
+     542.0,
+     355.0
+    ]
+   ],
+   "actor_y": -4.36,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 145.6,
+   "file": "images/000145.600.png",
+   "gt": [
+    [
+     503.0,
+     277.0,
+     543.0,
+     354.0
+    ]
+   ],
+   "actor_y": -4.14,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 145.8,
+   "file": "images/000145.800.png",
+   "gt": [
+    [
+     503.0,
+     276.0,
+     527.0,
+     354.0
+    ]
+   ],
+   "actor_y": -3.92,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 146.0,
+   "file": "images/000146.000.png",
+   "gt": [
+    [
+     488.0,
+     276.0,
+     518.0,
+     355.0
+    ]
+   ],
+   "actor_y": -3.7,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 146.2,
+   "file": "images/000146.200.png",
+   "gt": [
+    [
+     480.0,
+     277.0,
+     517.0,
+     355.0
+    ]
+   ],
+   "actor_y": -3.48,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 146.4,
+   "file": "images/000146.400.png",
+   "gt": [
+    [
+     476.0,
+     277.0,
+     500.0,
+     355.0
+    ]
+   ],
+   "actor_y": -3.26,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 146.6,
+   "file": "images/000146.600.png",
+   "gt": [
+    [
+     461.0,
+     278.0,
+     494.0,
+     356.0
+    ]
+   ],
+   "actor_y": -3.04,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 146.8,
+   "file": "images/000146.800.png",
+   "gt": [
+    [
+     454.0,
+     279.0,
+     494.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.82,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 147.0,
+   "file": "images/000147.000.png",
+   "gt": [
+    [
+     453.0,
+     279.0,
+     480.0,
+     357.0
+    ]
+   ],
+   "actor_y": -2.6,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 147.2,
+   "file": "images/000147.200.png",
+   "gt": [
+    [
+     439.0,
+     279.0,
+     464.0,
+     359.0
+    ]
+   ],
+   "actor_y": -2.38,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 147.4,
+   "file": "images/000147.400.png",
+   "gt": [
+    [
+     423.0,
+     279.0,
+     461.0,
+     358.0
+    ]
+   ],
+   "actor_y": -2.16,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 147.6,
+   "file": "images/000147.600.png",
+   "gt": [
+    [
+     418.0,
+     278.0,
+     445.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.94,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 147.8,
+   "file": "images/000147.800.png",
+   "gt": [
+    [
+     404.0,
+     278.0,
+     431.0,
+     356.0
+    ]
+   ],
+   "actor_y": -1.72,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 148.0,
+   "file": "images/000148.000.png",
+   "gt": [
+    [
+     389.0,
+     278.0,
+     428.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.5,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 148.2,
+   "file": "images/000148.200.png",
+   "gt": [
+    [
+     387.0,
+     278.0,
+     417.0,
+     355.0
+    ]
+   ],
+   "actor_y": -1.28,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 148.4,
+   "file": "images/000148.400.png",
+   "gt": [
+    [
+     374.0,
+     278.0,
+     395.0,
+     357.0
+    ]
+   ],
+   "actor_y": -1.06,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 148.6,
+   "file": "images/000148.600.png",
+   "gt": [
+    [
+     354.0,
+     278.0,
+     393.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.84,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 148.8,
+   "file": "images/000148.800.png",
+   "gt": [
+    [
+     349.0,
+     277.0,
+     379.0,
+     356.0
+    ]
+   ],
+   "actor_y": -0.62,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 149.0,
+   "file": "images/000149.000.png",
+   "gt": [
+    [
+     335.0,
+     277.0,
+     359.0,
+     355.0
+    ]
+   ],
+   "actor_y": -0.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 149.2,
+   "file": "images/000149.200.png",
+   "gt": [
+    [
+     316.0,
+     277.0,
+     356.0,
+     355.0
+    ]
+   ],
+   "actor_y": -0.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 149.4,
+   "file": "images/000149.400.png",
+   "gt": [
+    [
+     314.0,
+     277.0,
+     347.0,
+     355.0
+    ]
+   ],
+   "actor_y": 0.04,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 149.6,
+   "file": "images/000149.600.png",
+   "gt": [
+    [
+     302.0,
+     278.0,
+     322.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.26,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 149.8,
+   "file": "images/000149.800.png",
+   "gt": [
+    [
+     279.0,
+     278.0,
+     318.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.48,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 150.0,
+   "file": "images/000150.000.png",
+   "gt": [
+    [
+     274.0,
+     278.0,
+     308.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.7,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 150.2,
+   "file": "images/000150.200.png",
+   "gt": [
+    [
+     261.0,
+     279.0,
+     282.0,
+     357.0
+    ]
+   ],
+   "actor_y": 0.92,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 150.4,
+   "file": "images/000150.400.png",
+   "gt": [
+    [
+     238.0,
+     279.0,
+     278.0,
+     357.0
+    ]
+   ],
+   "actor_y": 1.14,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 150.6,
+   "file": "images/000150.600.png",
+   "gt": [
+    [
+     233.0,
+     279.0,
+     271.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.36,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 150.8,
+   "file": "images/000150.800.png",
+   "gt": [
+    [
+     225.0,
+     279.0,
+     249.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.58,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 151.0,
+   "file": "images/000151.000.png",
+   "gt": [
+    [
+     202.0,
+     278.0,
+     238.0,
+     358.0
+    ]
+   ],
+   "actor_y": 1.8,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 151.2,
+   "file": "images/000151.200.png",
+   "gt": [
+    [
+     193.0,
+     278.0,
+     233.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.02,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 151.4,
+   "file": "images/000151.400.png",
+   "gt": [
+    [
+     186.0,
+     279.0,
+     209.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.24,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 151.6,
+   "file": "images/000151.600.png",
+   "gt": [
+    [
+     163.0,
+     280.0,
+     199.0,
+     358.0
+    ]
+   ],
+   "actor_y": 2.46,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 151.8,
+   "file": "images/000151.800.png",
+   "gt": [
+    [
+     151.0,
+     281.0,
+     194.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.68,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 152.0,
+   "file": "images/000152.000.png",
+   "gt": [
+    [
+     146.0,
+     281.0,
+     174.0,
+     360.0
+    ]
+   ],
+   "actor_y": 2.9,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 152.2,
+   "file": "images/000152.200.png",
+   "gt": [
+    [
+     127.0,
+     282.0,
+     158.0,
+     363.0
+    ]
+   ],
+   "actor_y": 3.12,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 152.4,
+   "file": "images/000152.400.png",
+   "gt": [
+    [
+     111.0,
+     282.0,
+     156.0,
+     362.0
+    ]
+   ],
+   "actor_y": 3.34,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 152.6,
+   "file": "images/000152.600.png",
+   "gt": [
+    [
+     107.0,
+     281.0,
+     135.0,
+     361.0
+    ]
+   ],
+   "actor_y": 3.56,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 152.8,
+   "file": "images/000152.800.png",
+   "gt": [
+    [
+     90.0,
+     280.0,
+     118.0,
+     360.0
+    ]
+   ],
+   "actor_y": 3.78,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 153.0,
+   "file": "images/000153.000.png",
+   "gt": [
+    [
+     72.0,
+     279.0,
+     115.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.0,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 153.2,
+   "file": "images/000153.200.png",
+   "gt": [
+    [
+     66.0,
+     279.0,
+     100.0,
+     358.0
+    ]
+   ],
+   "actor_y": 4.22,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 153.4,
+   "file": "images/000153.400.png",
+   "gt": [
+    [
+     52.0,
+     279.0,
+     80.0,
+     360.0
+    ]
+   ],
+   "actor_y": 4.44,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 153.6,
+   "file": "images/000153.600.png",
+   "gt": [
+    [
+     33.0,
+     279.0,
+     79.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.66,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 153.8,
+   "file": "images/000153.800.png",
+   "gt": [
+    [
+     32.0,
+     279.0,
+     67.0,
+     359.0
+    ]
+   ],
+   "actor_y": 4.88,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 154.0,
+   "file": "images/000154.000.png",
+   "gt": [
+    [
+     18.0,
+     280.0,
+     46.0,
+     359.0
+    ]
+   ],
+   "actor_y": 5.1,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 154.2,
+   "file": "images/000154.200.png",
+   "gt": [
+    [
+     0.0,
+     280.0,
+     42.0,
+     360.0
+    ]
+   ],
+   "actor_y": 5.32,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 154.4,
+   "file": "images/000154.400.png",
+   "gt": [
+    [
+     0.0,
+     281.0,
+     31.0,
+     361.0
+    ]
+   ],
+   "actor_y": 5.54,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 154.6,
+   "file": "images/000154.600.png",
+   "gt": [
+    [
+     0.0,
+     282.0,
+     14.0,
+     361.0
+    ]
+   ],
+   "actor_y": 5.76,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 154.8,
+   "file": "images/000154.800.png",
+   "gt": [
+    [
+     0.0,
+     295.0,
+     10.0,
+     361.0
+    ]
+   ],
+   "actor_y": 5.98,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 155.0,
+   "file": "images/000155.000.png",
+   "gt": [
+    [
+     0.0,
+     346.0,
+     5.0,
+     360.0
+    ]
+   ],
+   "actor_y": 6.2,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 155.2,
+   "file": "images/000155.200.png",
+   "gt": [],
+   "actor_y": 6.42,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 155.4,
+   "file": "images/000155.400.png",
+   "gt": [],
+   "actor_y": 6.64,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 155.6,
+   "file": "images/000155.600.png",
+   "gt": [],
+   "actor_y": 6.86,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 155.8,
+   "file": "images/000155.800.png",
+   "gt": [],
+   "actor_y": 7.08,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 156.0,
+   "file": "images/000156.000.png",
+   "gt": [],
+   "actor_y": 7.3,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 156.2,
+   "file": "images/000156.200.png",
+   "gt": [],
+   "actor_y": 7.52,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 156.4,
+   "file": "images/000156.400.png",
+   "gt": [],
+   "actor_y": 7.74,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 156.6,
+   "file": "images/000156.600.png",
+   "gt": [],
+   "actor_y": 7.96,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 156.8,
+   "file": "images/000156.800.png",
+   "gt": [],
+   "actor_y": 8.18,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 157.0,
+   "file": "images/000157.000.png",
+   "gt": [],
+   "actor_y": 8.4,
+   "phase": "yuruyor"
+  },
+  {
+   "stamp": 157.2,
+   "file": "images/000157.200.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 157.4,
+   "file": "images/000157.400.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  },
+  {
+   "stamp": 157.6,
+   "file": "images/000157.600.png",
+   "gt": [],
+   "actor_y": 8.5,
+   "phase": "duruyor"
+  }
+ ]
+}

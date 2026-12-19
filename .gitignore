@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Çalışma çıktıları
+logs/
+
+# Model ağırlıkları (ilk çalıştırmada otomatik indirilir)
+weights/
+
+# Yerel notlar ve rapor dosyaları
+ILERLEME.md
+*.docx
+*.pdf
