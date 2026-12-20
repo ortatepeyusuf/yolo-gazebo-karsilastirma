@@ -26,7 +26,9 @@ Accuracy hesabındaki **TN** (doğru negatif) anlamlı hale gelir.
 ```
 models/x500_yolo/      PX4 x500 + RGB kamera + segmentasyon kamerası (özel model)
 worlds/yolo_test.sdf   Test dünyası (src/gen_world.py ile üretilir) + _meta.json (yörünge)
+simulasyon.sh          Simülasyonu seçilen modelle tek komutta açar
 scripts/
+  record_video.sh      Sunum videolarını üretir
   run_experiment.sh    TÜM deneyi uçtan uca çalıştırır
   run_sim.sh/stop_sim.sh  Gazebo (sunucu+GUI) ve PX4 SITL'i başlat/durdur
   gui.config           Gazebo GUI düzeni (3B görünüm + drone kamerası paneli + screenshot)
@@ -37,6 +39,9 @@ src/
   gzcam.py             gz-transport: RGB + segmentasyon eşleştirme, GT kutusu çıkarımı
   collect_dataset.py   Senkron kare + GT kaydı (YOLO formatı + annotations.json)
   live_detect.py       Canlı tespit, anlık metrikler, rapor ekran görüntüsü
+  record_video.py      Sunum videoları için ortak kare kaydı
+  render_comparison.py Üç modeli yan yana gösteren video
+  render_videos.py     Ortak kayıttan model başına metrikli video
   evaluate.py          Aynı veri seti üzerinde 3 modelin karşılaştırması + grafikler
   metrics.py           TP/FP/FN/TN, P/R/F1/Accuracy, AP hesapları
   models_cfg.py        Model listesi, eşikler
@@ -57,7 +62,26 @@ python3 -m venv .venv
 Gerekenler: Gazebo Harmonic + `python3-gz-transport13`, derlenmiş PX4
 (`~/PX4-Autopilot`, `make px4_sitl`). PX4 başka yerdeyse: `export PX4_DIR=/yol/PX4-Autopilot`.
 
-## Çalıştırma
+## Simülasyonu tek komutla açma
+
+```bash
+./simulasyon.sh yolov8n      # veya yolo11n, yolo26n (kısaca 8, 11, 26)
+```
+Gazebo ve PX4 açılır, drone kalkıp askıda kalır ve seçilen modelin canlı tespit penceresi gelir.
+Tespit penceresinde `q` ile pencere kapanır ve simülasyon açıkken başka model seçilebilir;
+terminalde `Ctrl+C` her şeyi kapatır. Bu mod `results/` altındaki sonuçları değiştirmez.
+
+## Sunum videoları
+
+```bash
+./scripts/record_video.sh                 # 30 s kayıt (penceresiz) + karşılaştırma videosu
+RENDER_ONLY=1 ./scripts/record_video.sh   # son kayıttan yalnızca videoyu yeniden üret
+```
+`videolar/karsilastirma.mp4`: ekran üçe bölünür ve modeller sırayla (v8n, 11n, 26n) insanın aynı
+~10 s'lik gidiş-gelişini izler; bölümü biten modelin metrikleri altında açılır, en sonda ortalama metrik tablosu gelir. Üç model aynı karelerde çalıştırılır.
+Model başına ayrı, ayrıntılı video için: `scripts/py.sh src/render_videos.py`.
+
+## Çalıştırma (deney)
 
 ```bash
 ./scripts/run_experiment.sh          # 10 m'de tüm deney (~15 dk, CPU)

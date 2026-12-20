@@ -13,3 +13,6 @@ weights/
 ILERLEME.md
 *.docx
 *.pdf
+
+# Üretilen sunum videoları (scripts/record_video.sh)
+videolar/

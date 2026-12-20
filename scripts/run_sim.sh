@@ -9,7 +9,7 @@ LOG="$PROJ_DIR/logs"; mkdir -p "$LOG"
 [ -f "$PROJ_DIR/worlds/yolo_test.sdf" ] || python3 "$PROJ_DIR/src/gen_world.py"
 
 echo "[run_sim] Gazebo sunucusu başlatılıyor..."
-gz sim -r -s -v 2 "$PROJ_DIR/worlds/yolo_test.sdf" > "$LOG/gz_server.log" 2>&1 &
+gz sim -r -s -v 2 "${WORLD_FILE:-$PROJ_DIR/worlds/yolo_test.sdf}" > "$LOG/gz_server.log" 2>&1 &
 echo $! > "$LOG/gz_server.pid"
 
 if [ -z "$HEADLESS" ]; then

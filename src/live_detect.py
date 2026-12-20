@@ -117,7 +117,11 @@ def main():
     ap.add_argument("--show", action="store_true", help="OpenCV penceresinde göster")
     ap.add_argument("--shot", action="store_true", help="Rapor ekran görüntüsü al")
     ap.add_argument("--shot-y", type=float, default=-2.0, help="Ekran görüntüsü için insanın Y konumu (m)")
+    ap.add_argument("--demo", action="store_true",
+                    help="Sunum modu: pencere q/ESC ile kapanana dek sürer, results/canli değişmez")
     a = ap.parse_args()
+    if a.demo:
+        a.show, a.duration = True, float("inf")
 
     name, weights, hexcol = next(m for m in MODELS if m[0] == a.model)
     color = hex2bgr(hexcol)
@@ -138,7 +142,12 @@ def main():
     t_start = r[0]
     shot_done = not a.shot
     prev_y = None
-    print(f"[live] {name} canlı test başladı ({a.duration:.0f} s)")
+    win = f"{name} - canli tespit (q: kapat)" if a.demo else "YOLO canli test"
+    if a.demo:
+        cv2.namedWindow(win, cv2.WINDOW_NORMAL)
+        cv2.resizeWindow(win, 800, 680)
+        cv2.moveWindow(win, 1100, 60)       # Gazebo 3B görünümünü kapatmasın
+    print(f"[live] {name} canlı test başladı ({'q ile kapanır' if a.demo else f'{a.duration:.0f} s'})")
     while True:
         r = cam.get_pair(timeout=10)
         if r is None:
@@ -157,8 +166,10 @@ def main():
         y, phase = actor_state(st, meta)
         vis = draw(img, dets, gts, color, name, stats, len(all_d), phase, st, ms)
         if a.show:
-            cv2.imshow("YOLO canli test", vis)
-            cv2.waitKey(1)
+            cv2.imshow(win, vis)
+            key = cv2.waitKey(1) & 0xFF
+            if a.demo and (key in (ord("q"), 27) or cv2.getWindowProperty(win, cv2.WND_PROP_VISIBLE) < 1):
+                break
 
         # Ekran görüntüsü: insan --shot-y noktasını yürürken geçiyor ve doğru tespit edilmiş
         status = M.match_frame(dets, gts, IOU_THR)[0]
@@ -183,9 +194,10 @@ def main():
     stats = M.evaluate(all_d, all_g, CONF_THR, IOU_THR)
     stats.update({"model": name, "frames": len(all_d), "latency_ms_mean": float(np.mean(times)),
                   "fps": 1000 / float(np.mean(times))})
-    out = ROOT / "results" / "canli"
-    out.mkdir(parents=True, exist_ok=True)
-    (out / f"{name}.json").write_text(json.dumps(stats, indent=2))
+    if not a.demo:      # sunum denemeleri rapordaki canlı test sonuçlarının üzerine yazmasın
+        out = ROOT / "results" / "canli"
+        out.mkdir(parents=True, exist_ok=True)
+        (out / f"{name}.json").write_text(json.dumps(stats, indent=2))
     print(f"[live] {name}: P={stats['precision']:.4f} R={stats['recall']:.4f} F1={stats['f1']:.4f} "
           f"Acc={stats['accuracy']:.4f} ({len(all_d)} kare, {stats['latency_ms_mean']:.1f} ms)")
     if a.show:
