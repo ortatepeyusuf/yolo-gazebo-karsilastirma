@@ -50,6 +50,28 @@ def build_trajectory(dist, amp, wide, speed, pause, turn):
     return wps
 
 
+def densify(wps, step):
+    """Anahtar waypoint'leri `step` saniye aralıklı doğrusal örneklere böler.
+
+    Gazebo actor yörüngesini waypoint'ler arasında spline ile ara değerler. Seyrek noktalarda bu
+    spline duruşlarda insanı ~0,8 m kaydırıyor (aynı konumdaki iki nokta arasında bile komşu
+    noktalardan gelen teğet yüzünden ileri gidip geri geliyor). Sık ve doğrusal dizilmiş noktalarda
+    spline düz çizgiye oturur; duruşta komşu noktalar aynı olduğundan insan yerinde kalır.
+    Dönüşler, insanın yüzü kameraya (yaw = pi) bakacak yönde yapılır.
+    """
+    out = [wps[0]]
+    for (t0, x0, y0, a0), (t1, x1, y1, a1) in zip(wps, wps[1:]):
+        if a1 - a0 < -1e-6:            # +pi/2 -> -pi/2: pi üzerinden (kameraya dönük) dön
+            a1 += 2 * math.pi
+        n = max(1, math.ceil((t1 - t0) / step - 1e-9))
+        for k in range(1, n + 1):
+            r = k / n
+            a = a0 + r * (a1 - a0)
+            a = math.atan2(math.sin(a), math.cos(a))
+            out.append((t0 + r * (t1 - t0), x0 + r * (x1 - x0), y0 + r * (y1 - y0), a))
+    return out
+
+
 def box(name, pose, size, rgb):
     r, g, b = rgb
     return f"""
@@ -98,7 +120,7 @@ def make_world(args):
     wps = build_trajectory(args.dist, args.amp, args.wide, args.speed, args.pause, args.turn)
     wp_xml = "\n".join(
         f"          <waypoint><time>{t:.2f}</time><pose>{x:.3f} {y:.3f} 1.0 0 0 {yaw:.4f}</pose></waypoint>"
-        for (t, x, y, yaw) in wps
+        for (t, x, y, yaw) in densify(wps, args.step)
     )
     d = args.dist
     distractors = "".join([
@@ -230,7 +252,7 @@ def make_world(args):
     out.write_text(world, encoding="utf-8")
     meta = {
         "dist_m": args.dist, "amp_m": args.amp, "wide_m": args.wide,
-        "speed_mps": args.speed, "pause_s": args.pause, "turn_s": args.turn,
+        "speed_mps": args.speed, "pause_s": args.pause, "turn_s": args.turn, "step_s": args.step,
         "cycle_s": wps[-1][0], "waypoints": wps,
     }
     (ROOT / "worlds" / "yolo_test_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
@@ -245,4 +267,6 @@ if __name__ == "__main__":
     p.add_argument("--speed", type=float, default=1.1, help="Yürüme hızı (m/s)")
     p.add_argument("--pause", type=float, default=2.5, help="Uçlarda durma süresi (s)")
     p.add_argument("--turn", type=float, default=0.8, help="Yerinde dönüş süresi (s)")
+    p.add_argument("--step", type=float, default=0.1,
+                   help="SDF'e yazılan waypoint aralığı (s); seyrek olursa insan duruşta kayar")
     make_world(p.parse_args())

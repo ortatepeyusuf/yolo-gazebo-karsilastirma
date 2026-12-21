@@ -5,6 +5,7 @@
   "speed_mps": 1.1,
   "pause_s": 2.5,
   "turn_s": 0.8,
+  "step_s": 0.1,
   "cycle_s": 62.29090909090908,
   "waypoints": [
     [
